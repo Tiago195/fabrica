@@ -1,0 +1,8 @@
+{
+ "titulo": "A febre é vilã ou heroína?",
+ "estilo": "papel", "mestre": "pt-BR", "fps": 30, "folga_final": 62,
+ "falas": ["fogo","frio","estranho","defeito","proposito","castelo","guarda","gelado","tremer","devagar","soldados","heroina","queima","alerta","malaria","nobel","completo"],
+ "marcos": {"fogo":["fogo"],"frio":["treme","frio"],"defeito":["defeito"],"proposito":["liga","proposito"],"castelo":["castelo","invadido"],"guarda":["guarda","aumenta"],"gelado":["gelado"],"tremer":["tremer","rapido"],"devagar":["invasores","devagar"],"soldados":["soldados","melhor"],"heroina":["heroina","quase"],"queima":["queima"],"alerta":["alta","passa","bebe","medico"],"malaria":["malaria","causar"],"nobel":["nobel"],"completo":["completo"]},
+ "cenas": [["c1a","fogo",null],["c1b","frio",-3],["c2a","estranho",-3],["c2b","proposito",-3],["c3a","castelo",-6],["c3b","guarda",-3],["c4a","gelado",-4],["c4b","tremer",-3],["c5a","devagar",-5],["c5b","soldados",-3],["c6a","heroina",-4],["c6b","queima",-3],["c6c","alerta",-4],["c7a","malaria",-7],["c7b","nobel",-3],["c7c","completo",-4]],
+ "carimbos": [["treme","c2a"],["liga","c3a"],["castelo","c3b"],["tremer","c5a"],["soldados","c6a"],["medico","c7a"],["nobel","c7c"]]
+}

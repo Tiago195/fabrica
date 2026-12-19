@@ -1,0 +1,17 @@
+{"idioma":"pt-BR","capitulo":"A panela de ácido na sua barriga",
+ "direcao":"Narrador brasileiro, sotaque do Brasil. Animado e divertido, como quem mostra um brinquedo novo pra um amigo. Fica intrigado em 'Agora vem o problema'. Faz uma pausa curta antes de 'de proteína', outra antes de 'Como?' e outra antes de 'É de gosma'. Termina em tom de segredo. Sem soar como locutor.",
+ "falas":{
+ "panela":"Imagina / uma [panela]panela<destaque> / dentro da sua [barriga]barriga.<perigo>",
+ "semfogo":"Só que ela / não usa [fogo]fogo.<perigo> / Ela usa [acido]ácido.<acido>",
+ "lamina":"Um ácido tão [forte]forte<acido> / que, em laboratório, / conseguiu [corroer]corroer<perigo> / uma lâmina de metal.<gel>",
+ "equipe":"E ele não trabalha sozinho. / Tem também uma [equipe]equipe<destaque> / de tesourinhas microscópicas, / [pepsina]chamada pepsina.<destaque>",
+ "amolece":"O ácido<acido> [amolece]amolece a comida, / e as tesourinhas<destaque> / [picam]picam as proteínas / em pedacinhos.",
+ "sopa":"Em algumas [horas]horas, / aquele bife<perigo> / [sopa]vira uma sopa.<destaque>",
+ "problema":"Agora vem / o [problema]problema.<perigo> / Do que é [feito]feito / o seu estômago?<destaque>",
+ "proteina":"De [musculo]músculo, / de [celulas]células... / de [proteina]proteína.<destaque>",
+ "parecidos":"Pra esse ácido,<acido> / [voce]você e o bife<perigo> / são bem [parecidos]parecidos.",
+ "papelao":"É como [guardar]guardar fogo<perigo> / dentro de uma caixa / de papelão.<destaque> / Devia dar [errado]errado<perigo> rapidinho.",
+ "inteiro":"Mas você [almoca]almoça, / [janta]janta, / e continua [inteiro]inteiro.<acido> / [como]Como?<destaque>",
+ "armadura":"Com uma [armadura]armadura.<gel> / Só que ela / não é de [ferro]ferro. / [gosma]É de gosma.<gel>",
+ "guarda":"[guarda]Guarda essa gosma<gel> na cabeça, / porque é ela / que a [bacteria]bactéria<bacteria> do copo / vai [furar]furar.<perigo>"},
+ "textos":{"lab":"EM LABORATÓRIO","pepsina":"PEPSINA","equipe":"ÁCIDO + TESOURINHAS","musculo":"MÚSCULO","celulas":"CÉLULAS","proteina":"PROTEÍNA","voce":"VOCÊ TAMBÉM É PROTEÍNA","gosma":"GOSMA!"}}

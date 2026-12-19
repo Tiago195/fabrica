@@ -1,0 +1,8 @@
+{
+ "titulo": "Por que seu estômago não derrete você?",
+ "estilo": "papel", "mestre": "pt-BR", "fps": 30, "folga_final": 62,
+ "falas": ["acido","corroer","desmancha","carne","pergunta","armadura","muco","segura","folga","troca","reforma","bacteria","bilhoes","desconfia","consegue","medico","completo"],
+ "marcos": {"corroer":["corroi"],"desmancha":["desmancha"],"carne":["olha","eu_tambem","suor","carne_tambem"],"pergunta":["derrete"],"armadura":["armadura","gosma"],"muco":["muco","gruda","parede"],"segura":["segura","neutraliza"],"folga":["sem_folga","cansa"],"troca":["troca","dias"],"reforma":["sem_fim"],"bacteria":["bacteria","broca_liga"],"bilhoes":["multidao","bilhoes"],"desconfia":["desconfia"],"consegue":["racha"],"medico":["bebeu","descobrir"],"completo":["completo"]},
+ "cenas": [["s1a","acido",null],["s1b","corroer",-2],["s2a","desmancha",-3],["s2b","carne",-2],["s2c","pergunta",-3],["s3a","armadura",-5],["s3b","muco",-1],["s3c","segura",-1],["s4a","folga",-5],["s4b","troca",-2],["s4c","reforma",-2],["s5a","bacteria",-7],["s5b","bilhoes",-3],["s5c","desconfia",-2],["s6a","consegue",-4],["s6b","medico",-4],["s6c","completo",-5]],
+ "carimbos": [["corroi","s2a"],["gosma","s3b"],["sem_fim","s5a"],["bilhoes","s5c"],["descobrir","s6c"]]
+}

@@ -1,0 +1,12 @@
+{
+ "idioma": "en",
+ "capitulo": "The castle",
+ "direcao": "Teste",
+ "falas": {
+  "a": "Now the / [mostra]middle<destaque> block.",
+  "b": "The castle<destaque> / [liga]shakes,<perigo> / and the soldiers arrive."
+ },
+ "textos": {
+  "titulo": "MIDDLE BLOCK"
+ }
+}

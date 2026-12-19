@@ -1,0 +1,272 @@
+{
+ "titulo": "Autópsia do ET — parte 1",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "formato": "vertical",
+ "original": true,
+ "folga_final": 80,
+ "falas": [
+  "ano",
+  "parou",
+  "chocou",
+  "real",
+  "farsa",
+  "santilli",
+  "cleveland",
+  "senhor",
+  "diferenciada",
+  "musica",
+  "roswell",
+  "forca",
+  "segredo",
+  "general",
+  "queda",
+  "naoera",
+  "corpos",
+  "casa",
+  "projetor",
+  "kodak",
+  "minutos",
+  "compra",
+  "valor",
+  "londres"
+ ],
+ "marcos": {
+  "ano": [
+   "m1995",
+   "youtube",
+   "rede",
+   "tiktok"
+  ],
+  "parou": [
+   "mundo",
+   "mesmo"
+  ],
+  "chocou": [
+   "chocou",
+   "traumatizou",
+   "crianca"
+  ],
+  "real": [
+   "real",
+   "autopsia",
+   "et"
+  ],
+  "farsa": [
+   "nao",
+   "farsa"
+  ],
+  "santilli": [
+   "santilli",
+   "produtor"
+  ],
+  "cleveland": [
+   "documentario",
+   "muito",
+   "cleveland"
+  ],
+  "senhor": [
+   "cinegrafista",
+   "senhorzinho",
+   "oitenta",
+   "rarissima",
+   "elvis",
+   "m1955"
+  ],
+  "diferenciada": [
+   "parada"
+  ],
+  "musica": [
+   "musica",
+   "naoera"
+  ],
+  "roswell": [
+   "filmagens",
+   "roswell",
+   "m1947"
+  ],
+  "forca": [
+   "forca",
+   "decada"
+  ],
+  "segredo": [
+   "segredo",
+   "manhattan"
+  ],
+  "general": [
+   "mais",
+   "junho",
+   "telefonema",
+   "general"
+  ],
+  "queda": [
+   "queda",
+   "correndo",
+   "filmar"
+  ],
+  "naoera": [
+   "naoera",
+   "humana"
+  ],
+  "corpos": [
+   "comoassim",
+   "disco",
+   "corpos",
+   "naohumanos"
+  ],
+  "casa": [
+   "caiu"
+  ],
+  "projetor": [
+   "projetor",
+   "parede",
+   "rolo",
+   "tava",
+   "autopsia2"
+  ],
+  "kodak": [
+   "kodak",
+   "data",
+   "batia",
+   "m1947b"
+  ],
+  "minutos": [
+   "cinquenta",
+   "dezessete"
+  ],
+  "compra": [
+   "aceitou"
+  ],
+  "valor": [
+   "valor"
+  ],
+  "londres": [
+   "londres",
+   "imprevistos"
+  ]
+ },
+ "cenas": [
+  [
+   "c1",
+   "ano",
+   null
+  ],
+  [
+   "c2",
+   "parou",
+   0
+  ],
+  [
+   "c3",
+   "chocou",
+   0
+  ],
+  [
+   "c4",
+   "real",
+   0
+  ],
+  [
+   "c5",
+   "farsa",
+   0
+  ],
+  [
+   "c6",
+   "santilli",
+   0
+  ],
+  [
+   "c7",
+   "cleveland",
+   0
+  ],
+  [
+   "c8",
+   "senhor",
+   0
+  ],
+  [
+   "c9",
+   "diferenciada",
+   0
+  ],
+  [
+   "c10",
+   "musica",
+   0
+  ],
+  [
+   "c11",
+   "roswell",
+   0
+  ],
+  [
+   "c12",
+   "forca",
+   0
+  ],
+  [
+   "c13",
+   "segredo",
+   0
+  ],
+  [
+   "c14",
+   "general",
+   0
+  ],
+  [
+   "c15",
+   "queda",
+   0
+  ],
+  [
+   "c16",
+   "naoera",
+   0
+  ],
+  [
+   "c17",
+   "corpos",
+   0
+  ],
+  [
+   "c18",
+   "casa",
+   0
+  ],
+  [
+   "c19",
+   "projetor",
+   0
+  ],
+  [
+   "c20",
+   "kodak",
+   0
+  ],
+  [
+   "c21",
+   "minutos",
+   0
+  ],
+  [
+   "c22",
+   "compra",
+   0
+  ],
+  [
+   "c23",
+   "valor",
+   0
+  ],
+  [
+   "c24",
+   "londres",
+   0
+  ]
+ ],
+ "carimbos": []
+}

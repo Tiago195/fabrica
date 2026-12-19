@@ -1,0 +1,7 @@
+{
+ "titulo": "A panela de ácido", "estilo": "papel", "formato": "horizontal", "mestre": "pt-BR", "fps": 30, "folga_final": 30,
+ "falas": ["panela","semfogo","lamina","equipe","amolece","sopa","problema","proteina","parecidos","papelao","inteiro","armadura","guarda"],
+ "marcos": {"panela":["panela","barriga"],"semfogo":["fogo","acido"],"lamina":["forte","corroer"],"equipe":["equipe","pepsina"],"amolece":["amolece","picam"],"sopa":["horas","sopa"],"problema":["problema","feito"],"proteina":["musculo","celulas","proteina"],"parecidos":["voce","parecidos"],"papelao":["guardar","errado"],"inteiro":["almoca","janta","inteiro","como"],"armadura":["armadura","ferro","gosma"],"guarda":["guarda","bacteria","furar"]},
+ "cenas": [["c2a","panela",null],["c2b","semfogo",-4],["c2c","lamina",-4],["c2d","equipe",-4],["c2e","amolece",-4],["c2f","sopa",-4],["c2g","problema",-5],["c2h","proteina",-4],["c2i","parecidos",-4],["c2j","papelao",-4],["c2k","inteiro",-4],["c2l","armadura",-4],["c2m","guarda",-4]],
+ "carimbos": [["picam","c2f"],["voce","c2j"],["gosma","c2m"]]
+}

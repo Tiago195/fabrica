@@ -1,0 +1,242 @@
+{
+ "titulo": "Arca de Noé — parte 1",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "formato": "metade",
+ "original": true,
+ "folga_final": 80,
+ "falas": [
+  "broca",
+  "bateu",
+  "madeira",
+  "arca",
+  "ano",
+  "capitao",
+  "contorno",
+  "tamanho",
+  "wyatt",
+  "prova",
+  "estudo",
+  "fim",
+  "radar",
+  "estranho",
+  "natureza",
+  "carbono",
+  "cavidade",
+  "quebra",
+  "drone",
+  "afinal",
+  "ninguem"
+ ],
+ "marcos": {
+  "broca": [
+   "broca",
+   "morro",
+   "barco",
+   "turquia"
+  ],
+  "bateu": [
+   "quatro",
+   "bateu"
+  ],
+  "madeira": [
+   "madeira"
+  ],
+  "arca": [
+   "qualquer",
+   "arca",
+   "semana"
+  ],
+  "ano": [
+   "m1959"
+  ],
+  "capitao": [
+   "capitao",
+   "fotos"
+  ],
+  "contorno": [
+   "contorno",
+   "casco",
+   "encalhado"
+  ],
+  "tamanho": [
+   "tamanho",
+   "metros"
+  ],
+  "wyatt": [
+   "americano",
+   "dizer",
+   "arca2"
+  ],
+  "prova": [
+   "prova",
+   "zero",
+   "fama"
+  ],
+  "estudo": [
+   "m1996",
+   "geologo",
+   "natural"
+  ],
+  "fim": [
+   "fim",
+   "naofoi",
+   "m2026",
+   "investigada"
+  ],
+  "radar": [
+   "radar",
+   "ultrassom"
+  ],
+  "estranho": [
+   "estranhas",
+   "angulo"
+  ],
+  "natureza": [
+   "natureza",
+   "compartimentos"
+  ],
+  "carbono": [
+   "carbono",
+   "quarenta",
+   "organica",
+   "apodrecida"
+  ],
+  "cavidade": [
+   "camadas",
+   "cavidades",
+   "agua",
+   "comodo"
+  ],
+  "quebra": [
+   "dura",
+   "quebrou",
+   "calcario",
+   "testada",
+   "laboratorio"
+  ],
+  "drone": [
+   "drone",
+   "camera",
+   "vazios"
+  ],
+  "afinal": [
+   "encontraram",
+   "nao",
+   "enquanto"
+  ],
+  "ninguem": [
+   "ninguem",
+   "cientificamente"
+  ]
+ },
+ "cenas": [
+  [
+   "a1",
+   "broca",
+   null
+  ],
+  [
+   "a2",
+   "bateu",
+   0
+  ],
+  [
+   "a3",
+   "madeira",
+   0
+  ],
+  [
+   "a4",
+   "arca",
+   0
+  ],
+  [
+   "b1",
+   "ano",
+   0
+  ],
+  [
+   "b2",
+   "contorno",
+   0
+  ],
+  [
+   "b3",
+   "tamanho",
+   0
+  ],
+  [
+   "c1",
+   "wyatt",
+   0
+  ],
+  [
+   "c2",
+   "prova",
+   0
+  ],
+  [
+   "d1",
+   "estudo",
+   0
+  ],
+  [
+   "d2",
+   "fim",
+   0
+  ],
+  [
+   "e1",
+   "radar",
+   0
+  ],
+  [
+   "e2",
+   "estranho",
+   0
+  ],
+  [
+   "e3",
+   "natureza",
+   0
+  ],
+  [
+   "f1",
+   "carbono",
+   0
+  ],
+  [
+   "g1",
+   "cavidade",
+   0
+  ],
+  [
+   "g2",
+   "quebra",
+   0
+  ],
+  [
+   "g3",
+   "quebra",
+   150
+  ],
+  [
+   "h1",
+   "drone",
+   0
+  ],
+  [
+   "i1",
+   "afinal",
+   0
+  ],
+  [
+   "i2",
+   "ninguem",
+   0
+  ]
+ ],
+ "carimbos": []
+}

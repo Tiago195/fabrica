@@ -1,0 +1,36 @@
+import React from 'react';
+import {L, AM, C} from './base';
+export type Humor = 'feliz' | 'neutro' | 'choque' | 'serio' | 'frio';
+type P = {x: number; y: number; e?: number; bE?: number; bD?: number; humor?: Humor; pisca?: boolean; cabeca?: number; pele?: string; roupa?: string; cabelo?: string; liso?: boolean; jaleco?: boolean; oculos?: boolean; capacete?: boolean; barriga?: React.ReactNode; copo?: number; lx?: number; ly?: number; filtro?: boolean; elmo?: boolean; cachecol?: boolean; cheio?: number; longo?: boolean};
+// copo: 0 = mão embaixo, 1 = encostando na boca
+export const Gente: React.FC<P> = ({x, y, e = 1, bE = 10, bD = 10, humor = 'neutro', pisca, cabeca = 0, pele = '#b9794f', roupa = '#2f7d6b', cabelo = '#2b1d1a', liso, jaleco, oculos, capacete, barriga, copo, lx = 0, ly = 0, filtro = true, elmo, cachecol, cheio = 1, longo}) => {
+  const m = jaleco ? '#f3f0ea' : roupa, punho = jaleco ? '#cfcac0' : 'rgba(0,0,0,.25)';
+  const braco = (l: number, a: number) => <g transform={`translate(${l * 82},-385) rotate(${-l * a})`}>{jaleco && <path d="M0 0 V150" stroke={L} strokeWidth={60} strokeLinecap="round" />}<path d="M0 0 V150" stroke={m} strokeWidth={50} strokeLinecap="round" /><path d="M-25 148 H25" stroke={punho} strokeWidth={12} /><circle cy={182} r={27} fill={pele} /></g>;
+  const olho = (cx: number) => pisca ? <path key={cx} d={`M${cx - 12} -530 h24`} stroke={L} strokeWidth={6} strokeLinecap="round" /> : <g key={cx}><ellipse cx={cx + lx * 6} cy={-530 + ly * 6} rx={11} ry={humor === 'choque' ? 17 : 14} fill={L} /><circle cx={cx + 4 + lx * 6} cy={-535 + ly * 6} r={4} fill="#fff" /></g>;
+  const k = copo ?? 0, hx = 175 - 115 * k, hy = -300 - 135 * k, cx = 205 - 10 * k, cy = -285 - 30 * k;
+  return <g transform={`translate(${x},${y}) scale(${e})`} filter={filtro ? 'url(#recorte)' : undefined} fill="none">
+    <path d="M-42 -190 V-20 M42 -190 V-20" stroke="#3a4468" strokeWidth={62} /><path d="M-82 0 q0 -34 40 -34 h32 v34z M82 0 q0 -34 -40 -34 h-32 v34z" fill={jaleco ? '#5b4036' : '#f0b541'} />
+    {braco(-1, bE)}{copo === undefined && braco(1, bD)}
+    <path d={`M-70 -425 Q0 -450 70 -425 Q112 -412 114 -360 L${jaleco ? 130 : 122} ${jaleco ? -120 : -170} Q0 ${jaleco ? -100 : -150} ${jaleco ? -130 : -122} ${jaleco ? -120 : -170} L-114 -360 Q-112 -412 -70 -425z`} fill={m} stroke={jaleco ? L : undefined} strokeWidth={5} />
+    {jaleco ? <><path d="M-42 -432 L0 -330 L42 -432z" fill="#6fa3c7" /><path d="M-9 -420 h18 l7 62 l-16 20 l-16 -20z" fill="#d9472f" /><path d="M-46 -434 L0 -325 V-108 M46 -434 L0 -325" stroke={L} strokeWidth={6} /><path d="M40 -290 h52 v48 h-52z" stroke={L} strokeWidth={5} /><path d="M54 -300 v34" stroke="#2f5d8c" strokeWidth={9} /><circle cx={14} cy={-260} r={6} fill={L} /><circle cx={14} cy={-200} r={6} fill={L} /></>
+      : <><path d="M-58 -215 L-46 -275 H46 L58 -215z" fill="rgba(0,0,0,.18)" /><path d="M-55 -428 Q0 -375 55 -428" stroke="rgba(0,0,0,.25)" strokeWidth={16} /><path d="M-18 -402 v52 M18 -402 v40" stroke="#f4ecd8" strokeWidth={6} strokeLinecap="round" /></>}
+    {barriga}
+    {cachecol && <g><path d="M-78 -425 Q0 -385 78 -425 L84 -392 Q0 -350 -84 -392z" fill="#d9472f" stroke={L} strokeWidth={6} /><path d="M30 -384 L72 -396 L88 -262 L42 -254z" fill="#d9472f" stroke={L} strokeWidth={6} /><path d="M38 -300 L82 -308" stroke="#f7efdd" strokeWidth={12} /></g>}
+    <g transform={`rotate(${cabeca} 0 -430)`}>
+      {longo && <path d="M-112 -590 Q-150 -470 -128 -372 Q-90 -350 -62 -380 V-560 H62 V-380 Q90 -350 128 -372 Q150 -470 112 -590z" fill={cabelo} stroke={L} strokeWidth={4} />}<path d="M-24 -455 h48 v45 q-24 18 -48 0z" fill={pele} /><path d="M-24 -440 h48 v14 q-24 14 -48 0z" fill="rgba(60,20,10,.22)" />
+      <circle cx={-104} cy={-525} r={21} fill={pele} /><circle cx={104} cy={-525} r={21} fill={pele} />
+      <path d="M-104 -560 Q-104 -640 0 -640 Q104 -640 104 -560 V-520 Q100 -435 0 -435 Q-100 -435 -104 -520z" fill={pele} />
+      {liso ? <path d="M-110 -545 Q-125 -670 0 -672 Q125 -670 110 -545 Q96 -590 60 -600 Q-30 -582 -70 -606 Q-100 -590 -110 -545z" fill={cabelo} /> : [[-92, -590, 34], [-62, -632, 40], [-12, -655, 44], [42, -645, 42], [84, -602, 36], [10, -618, 34], [-34, -608, 30], [56, -606, 28]].map(([a, b, r], i) => <circle key={i} cx={a} cy={b} r={r} fill={cabelo} />)}
+      {olho(-40)}{olho(40)}
+      <path d={humor === 'choque' || humor === 'frio' ? 'M-60 -566 L-24 -578 M60 -566 L24 -578' : humor === 'serio' ? 'M-60 -572 L-22 -560 M60 -572 L22 -560' : 'M-60 -562 Q-42 -574 -24 -566 M60 -562 Q42 -574 24 -566'} stroke={cabelo} strokeWidth={10} strokeLinecap="round" />
+      <path d="M0 -522 q12 18 -4 22" stroke="rgba(80,35,15,.6)" strokeWidth={6} strokeLinecap="round" /><circle cx={-68} cy={-492} r={17} fill="#e0745c" opacity={.45} /><circle cx={68} cy={-492} r={17} fill="#e0745c" opacity={.45} />
+      {oculos && <g stroke={L} strokeWidth={7}><circle cx={-42} cy={-530} r={32} fill="rgba(255,255,255,.25)" /><circle cx={42} cy={-530} r={32} fill="rgba(255,255,255,.25)" /><path d="M-10 -532 h20 M-74 -534 h-26 M74 -534 h26" /></g>}
+      {humor === 'feliz' && <path d="M-34 -486 H34 Q28 -448 0 -448 Q-28 -448 -34 -486z" fill={L} />}{(humor === 'neutro' || humor === 'serio') && <path d="M-20 -470 H20" stroke={L} strokeWidth={7} strokeLinecap="round" />}{humor === 'choque' && <ellipse cy={-468} rx={15} ry={20} fill={L} />}
+      {humor === 'frio' && <g><rect x={-36} y={-488} width={72} height={34} rx={10} fill="#fff" stroke={L} strokeWidth={6} /><path d="M-18 -486v30M0 -486v30M18 -486v30M-34 -471h68" strokeWidth={4} stroke={L} /></g>}
+      {elmo && <g><path d="M0 -700 Q70 -770 130 -690 Q70 -720 10 -668z" fill="#d9472f" stroke={L} strokeWidth={6} /><path d="M-118 -548 Q-124 -686 0 -690 Q124 -686 118 -548 L84 -548 L84 -590 H-84 L-84 -548z" fill="#b9c2d2" stroke={L} strokeWidth={7} strokeLinejoin="round" /><path d="M-96 -592 H96" stroke="#8790a3" strokeWidth={16} /><path d="M0 -688 V-600" stroke="#e4e9f2" strokeWidth={12} /></g>}
+      {capacete && <g transform="translate(0,-598)"><path d="M-108 10 Q-104 -92 0 -92 Q104 -92 108 10z" fill={AM} stroke={L} strokeWidth={7} /><path d="M-132 12 H132" stroke={L} strokeWidth={26} strokeLinecap="round" /><path d="M-128 12 H128" stroke={AM} strokeWidth={13} strokeLinecap="round" /><path d="M0 -90 V2" stroke="#d99a22" strokeWidth={18} /></g>}
+    </g>
+    {copo !== undefined && <g><path d={`M86 -385 L${cx} ${cy} L${hx + 22} ${hy}`} stroke={L} strokeWidth={60} strokeLinejoin="round" strokeLinecap="round" /><path d={`M86 -385 L${cx} ${cy} L${hx + 22} ${hy}`} stroke={m} strokeWidth={50} strokeLinejoin="round" strokeLinecap="round" />
+      <g transform={`translate(${hx},${hy}) rotate(${-32 * k})`}><path d="M-38 -70 L-30 48 H30 L38 -70z" fill="rgba(225,240,245,.85)" stroke={L} strokeWidth={6} />{cheio > 0 && <path d="M-35 -32 L-30 44 H30 L35 -32z" transform={`translate(0,${44 * (1 - cheio)}) scale(1,${cheio})`} fill="#a9b64a" />}{cheio > .5 && <path d="M-16 -8 q8 -10 14 0 t14 0 M-14 20 q8 -10 14 0 t12 0" stroke="#6c419c" strokeWidth={7} strokeLinecap="round" />}</g><circle cx={hx + 26} cy={hy + 8} r={27} fill={pele} /><path d={`M${hx + 4} ${hy - 4} h26 M${hx + 4} ${hy + 14} h26`} stroke="rgba(80,35,15,.5)" strokeWidth={5} /></g>}
+  </g>;
+};

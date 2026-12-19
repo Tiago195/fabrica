@@ -1,0 +1,7 @@
+{
+ "titulo": "As Remendeiras, parte 1", "estilo": "papel", "mestre": "pt-BR", "fps": 30, "sem_voz": true, "folga_final": 62,
+ "falas": ["rasgar","tres","nina","bento","dora","dia","noite","maior","coisa","plano","some","mao","fora"],
+ "marcos": {"rasgar":["rasgar"],"tres":["tres","odeiam"],"nina":["agulha"],"bento":["tesoura"],"dora":["dora","carretel","acaba"],"dia":["fingem"],"noite":["aparece","vira"],"maior":["maior"],"coisa":["coisa","saindo"],"plano":["grita","escuta"],"some":["some"],"mao":["alto","maozinha"],"fora":["fora"]},
+ "cenas": [["r1a","rasgar",null],["r1b","tres",-4],["r2a","nina",-4],["r2b","bento",-4],["r2c","dora",-4],["r3a","dia",-5],["r3b","noite",-4],["r4a","maior",-5],["r4b","coisa",-4],["r5a","plano",-4],["r5b","some",-3],["r6a","mao",-4],["r6b","fora",-4]],
+ "carimbos": [["vira","r4a"]]
+}

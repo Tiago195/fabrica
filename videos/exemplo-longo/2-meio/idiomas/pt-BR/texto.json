@@ -1,0 +1,12 @@
+{
+ "idioma": "pt-BR",
+ "capitulo": "O castelo",
+ "direcao": "Teste",
+ "falas": {
+  "a": "Agora o bloco / do [mostra]meio.<destaque>",
+  "b": "O castelo<destaque> / [liga]treme,<perigo> / e os soldados chegam."
+ },
+ "textos": {
+  "titulo": "BLOCO DO MEIO"
+ }
+}

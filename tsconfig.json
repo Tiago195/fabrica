@@ -1,0 +1,2 @@
+{"compilerOptions":{"target":"ES2022","module":"ESNext","moduleResolution":"bundler","jsx":"react","strict":false,"noEmit":true,"esModuleInterop":true,"resolveJsonModule":true,"skipLibCheck":true,"lib":["ES2022","DOM"],
+"paths":{"@video/*":["./videos/et-3/*"],"@estilo/*":["./estilos/papel/*"],"@tempos":["./saida/et-3/pt-BR/tempos.json"]}},"include":["motor","estilos","videos"]}

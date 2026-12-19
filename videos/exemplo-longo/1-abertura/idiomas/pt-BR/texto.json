@@ -1,0 +1,12 @@
+{
+ "idioma": "pt-BR",
+ "capitulo": "Abertura",
+ "direcao": "Teste",
+ "falas": {
+  "a": "Este é o bloco / de [mostra]abertura.<destaque>",
+  "b": "Aqui a febre<perigo> / [liga]esquenta<perigo> / a tela deitada."
+ },
+ "textos": {
+  "titulo": "ABERTURA"
+ }
+}

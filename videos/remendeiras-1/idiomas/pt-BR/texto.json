@@ -1,0 +1,17 @@
+{"idioma":"pt-BR",
+ "direcao":"Narrador brasileiro, sotaque do Brasil, contando uma aventura de fantasia. Começa em tom de segredo, misterioso. Fica seco e engraçado em 'E elas não se suportam'. Apresenta cada personagem com carinho e ritmo. Acelera e cresce a tensão a partir de 'Hoje, o rasgo é o maior'. Corta curto em 'Dora some', com uma pausa de um segundo depois. Termina quase sussurrando, com uma pausa longa antes de 'Do lado de fora'. Sem soar como locutor.",
+ "falas":{
+ "rasgar":"Se o céu<gel> [rasgar]rasgar<perigo> / hoje à noite,",
+ "tres":"só [tres]três pessoas<destaque> / no mundo / sabem costurar. / E elas / [odeiam]não se suportam.<perigo>",
+ "nina":"Nina<gel> / tem a [agulha]agulha.",
+ "bento":"Bento<perigo> / tem a [tesoura]tesoura.",
+ "dora":"E a [dora]Dora,<destaque> / de oito anos, / tem um [carretel]carretel / que nunca [acaba]acaba.<destaque>",
+ "dia":"De dia, / eles [fingem]fingem / que nem se conhecem.<perigo>",
+ "noite":"De noite,<gel> / quando o rasgo [aparece]aparece, / a roupa deles / [vira]vira armadura<destaque> / de retalho.",
+ "maior":"Hoje, o rasgo / é o [maior]maior<perigo> / que já viram.",
+ "coisa":"E tem uma [coisa]coisa<bacteria> / [saindo]saindo de dentro.<perigo>",
+ "plano":"Nina<gel> [grita]grita o plano. / Bento<perigo> / não [escuta]escuta.",
+ "some":"Dora<destaque> [some]some.<perigo>",
+ "mao":"E lá no [alto]alto, / na beirada do rasgo, / aparece / uma [maozinha]mãozinha<destaque> / segurando / um carretel.<destaque>",
+ "fora":"Do lado de [fora]fora.<perigo>"},
+ "textos":{"nina":"NINA","bento":"BENTO","dora":"DORA","titulo":"AS REMENDEIRAS","continua":"CONTINUA..."}}

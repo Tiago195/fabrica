@@ -1,0 +1,42 @@
+"""Quando cada efeito toca. Só usa cenas (S) e marcos, nunca palavras."""
+seg=lambda a,b:max(.15,(b-a)/30)
+def ferve(d,n=9):
+    x=np.zeros(int(d*sr)+sr)
+    for k in range(int(d*n)):
+        b=bolha(); i=int(r.uniform(0,d)*sr); x[i:i+len(b)]+=b*r.uniform(.4,1)
+    return x[:int(d*sr)]
+def graos(d,n=45):
+    x=np.zeros(int(d*sr)+sr)
+    for k in range(int(d*n)):
+        b=nz(.025,2500,9000,'cai'); i=int(r.uniform(0,d)*sr); x[i:i+len(b)]+=b*r.uniform(.3,1)
+    return x[:int(d*sr)]
+def duelo(ini,em): E_(ini,whoosh(.25),.3,'w'); E_(em-6,tom(240,620,.4,1),.22,'sobe',-.4); E_(em+4,sino(1320,.5),.22,'ganha',-.4); E_(em+6,tom(420,220,.35,2),.16,'perde',.4); E_(em+8,carimbo(),.4,'carimbo')
+E_(0,graos(seg(0,S['q2'])),.5,'graos'); E_(marco('surpreender')-4,pop(480),.5,'pula'); E_(marco('surpreender')-2,sino(1175,.5),.22,'pula')
+E_(S['q2'],whoosh(.3),.32,'w'); E_(marco('corpo')-14,pop(330),.5,'janela'); E_(marco('corpo')-12,baque(),.3,'janela')
+E_(S['q3'],whoosh(.3),.32,'w')
+for i in range(7): E_(marco('dias')-27+i*4,pop(380+55*i),.36,'dia',-.5+.16*i)
+E_(S['q4']-9,rasga(),.14,'rasgo'); duelo(S['q4']+3,marco('vezes')); duelo(S['q5'],marco('fibras')-8)
+E_(S['q6'],whoosh(.3),.3,'w'); E_(marco('absorver')-6,ferve(seg(marco('absorver')-6,S['q7']),12),.4,'bebe')
+for i in range(2): E_(marco('absorver')+i*14,gole(),.35,'gole')
+E_(marco('gel')-3,gosma(),.55,'gel'); E_(marco('gel')-3,pop(260),.4,'gel'); E_(marco('estomago')-8,whoosh(.4,3000),.35,'entra'); E_(marco('estomago')+2,gosma(),.35,'pousa')
+E_(S['q8'],whoosh(.3),.3,'w'); E_(marco('satisfeito')-6,sino(988,.7),.22,'feliz',-.3)
+for k in range(int((S['q9']-S['q8'])/6)): E_(S['q8']+k*6,tom(1500 if k%2 else 1200,1000,.03,5),.24,'relogio',.4)
+E_(marco('satisfeito')-4,nz(.16,900,6000,'cai'),.3,'risca',.4); E_(marco('satisfeito')+1,nz(.16,900,6000,'cai'),.3,'risca',.4)
+E_(S['q9'],whoosh(.3),.32,'w'); E_(marco('proteinas')-4,tom(130,260,.3,2),.35,'levanta',-.3); E_(marco('proteinas')+4,sino(520,.6),.3,'ferro',-.3); E_(marco('proteinas')+6,carimbo(),.42,'carimbo'); E_(marco('ovo')-6,nz(.12,1500,7000,'cai'),.3,'trinca',.5)
+E_(S['q10'],splash(),.45,'salta',.3); E_(marco('omega'),carimbo(),.42,'carimbo'); E_(S['q11']-9,splash(),.35,'cai',-.2)
+E_(S['q11'],fogo(seg(S['q11'],marco('inflamacao')+4)),.32,'fogo',.4); E_(marco('inflamacao')-14,chiado(seg(marco('inflamacao')-14,S['q12'])),.3,'apaga',.2)
+duelo(S['q12'],S['q12']+18); duelo(S['q13'],marco('dobro')+2)
+E_(S['q14'],rasga(),.4,'rasgo'); E_(marco('colher')-6,whoosh(.35,3500),.35,'colher',.4); E_(marco('colher')+4,sino(1900,.4),.2,'colher'); E_(marco('digestao')-18,graos(.45,60),.5,'graos'); E_(marco('digestao')-12,gole(),.42,'gole'); E_(marco('digestao')-2,sino(1320,.6),.22,'feliz')
+for k in range(5): E_(S['q15']+k*5,tom(160,120,.06,4)+.3*nz(.06,1000,5000,'cai'),.34,'trilho')
+E_(S['q15'],whoosh(1.0,3000),.35,'desce'); E_(marco('glicemia')+14,sino(784,.8),.2,'calmo'); E_(marco('glicemia')+20,sino(988,.8),.18,'calmo')
+for k in range(int((S['q17']-S['q16'])/14)): E_(S['q16']+k*14,tom(70,42,.14,4),.55,'coracao'); E_(S['q16']+5+k*14,tom(62,40,.12,4),.4,'coracao')
+for k in range(6): E_(marco('colesterol')+k*3,pop(300+50*k),.28,'limpa',-.6+.24*k)
+E_(S['q17'],rasga(),.4,'rasgo'); E_(S['q17']+6,nz(.3,900,4000,'sobe'),.25,'cheira'); E_(S['q17']+15,nz(.3,900,4000,'sobe'),.25,'cheira'); E_(marco('cheiro')-3,carimbo(),.4,'nada',.4); E_(marco('gosto')-4,pop(350),.4,'duvida',.5)
+E_(S['q18'],whoosh(.3),.3,'w'); E_(marco('comida')-10,graos(.6),.5,'graos'); E_(marco('doce')-14,whoosh(.4,3500),.4,'troca'); E_(marco('doce')-4,sino(1568,.7),.24,'doce')
+E_(S['q19'],whoosh(.3),.3,'w'); E_(S['q19']+4,graos(.4,60),.4,'graos'); E_(marco('crua')-4,pop(560),.42,'pula')
+E_(S['q20'],whoosh(.3),.3,'w'); h=marco('hidratar')-6; E_(h,tom(800,260,.3,1.5),.22,'cai'); E_(h+6,splash(),.6,'tchibum'); E_(h+10,ferve(seg(h+10,S['q21']),8),.28,'banho')
+E_(marco('vinte')+1,carimbo(),.42,'carimbo',-.3)
+for k in range(5): E_(marco('vinte')+4+k*4,tom(1500 if k%2 else 1200,1000,.03,5),.28,'relogio',.4)
+E_(marco('potencializar')-4,sino(1047,.8),.28,'plim'); E_(marco('potencializar'),sino(1568,.8),.2,'plim')
+E_(S['q21']-5,baque(),.14,'baque'); E_(marco('gostosa')-5,corneta(523,.14),.2,'pose',-.4); E_(marco('gostosa')-3,tom(1400,2800,.2,2),.16,'assobio',-.4); E_(marco('gostoso')-5,corneta(659,.14),.2,'pose',.4); E_(marco('gostoso')-3,tom(1400,2800,.2,2),.16,'assobio',.4); E_(marco('saude')-5,corneta(784,.4),.22,'saude'); E_(marco('saude')-4,baque(),.45,'saude')
+E_(S['q22'],whoosh(.35),.4,'w'); E_(marco('segue')+6,pop(300),.35,'oculos'); E_(marco('segue')+11,carimbo(),.5,'perfil'); E_(marco('segue')+12,sino(1320,1.1),.26,'fim')

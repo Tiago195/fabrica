@@ -1,0 +1,215 @@
+{
+ "titulo": "Chia todos os dias (edição original)",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "folga_final": 40,
+ "falas": [
+  "surpresa",
+  "corpo",
+  "dias",
+  "calcio",
+  "fibra",
+  "agua",
+  "gel",
+  "satisfeito",
+  "ovo",
+  "salmao",
+  "inflama",
+  "tomate",
+  "banana",
+  "colher",
+  "glicemia",
+  "colesterol",
+  "cheiro",
+  "comida",
+  "crua",
+  "hidratar",
+  "gostoso",
+  "segue"
+ ],
+ "marcos": {
+  "surpresa": [
+   "surpreender"
+  ],
+  "corpo": [
+   "corpo"
+  ],
+  "dias": [
+   "chia",
+   "dias"
+  ],
+  "calcio": [
+   "vezes",
+   "leite"
+  ],
+  "fibra": [
+   "fibras",
+   "aveia"
+  ],
+  "agua": [
+   "absorver",
+   "agua"
+  ],
+  "gel": [
+   "gel",
+   "estomago"
+  ],
+  "satisfeito": [
+   "satisfeito",
+   "tempo"
+  ],
+  "ovo": [
+   "proteinas",
+   "ovo"
+  ],
+  "salmao": [
+   "omega",
+   "salmao"
+  ],
+  "inflama": [
+   "inflamacao"
+  ],
+  "tomate": [
+   "tomate"
+  ],
+  "banana": [
+   "dobro",
+   "banana"
+  ],
+  "colher": [
+   "colher",
+   "digestao"
+  ],
+  "glicemia": [
+   "glicemia",
+   "saciedade"
+  ],
+  "colesterol": [
+   "colesterol",
+   "pressao"
+  ],
+  "cheiro": [
+   "cheiro",
+   "gosto"
+  ],
+  "comida": [
+   "comida",
+   "doce"
+  ],
+  "crua": [
+   "crua"
+  ],
+  "hidratar": [
+   "hidratar",
+   "vinte",
+   "potencializar"
+  ],
+  "gostoso": [
+   "gostosa",
+   "gostoso",
+   "saude"
+  ],
+  "segue": [
+   "segue"
+  ]
+ },
+ "cenas": [
+  [
+   "p1",
+   "surpresa",
+   null
+  ],
+  [
+   "p2",
+   "corpo",
+   21
+  ],
+  [
+   "p3",
+   "dias",
+   3
+  ],
+  [
+   "p4",
+   "calcio",
+   5
+  ],
+  [
+   "p5",
+   "agua",
+   -4
+  ],
+  [
+   "p6",
+   "gel",
+   3
+  ],
+  [
+   "p7",
+   "ovo",
+   -1
+  ],
+  [
+   "p8",
+   "inflama",
+   0
+  ],
+  [
+   "p9",
+   "tomate",
+   5
+  ],
+  [
+   "p10",
+   "colher",
+   2
+  ],
+  [
+   "p11",
+   "colher",
+   42
+  ],
+  [
+   "p12",
+   "glicemia",
+   -3
+  ],
+  [
+   "p13",
+   "colesterol",
+   -1
+  ],
+  [
+   "p14",
+   "cheiro",
+   1
+  ],
+  [
+   "p15",
+   "comida",
+   1
+  ],
+  [
+   "p16",
+   "crua",
+   -1
+  ],
+  [
+   "p17",
+   "hidratar",
+   -1
+  ],
+  [
+   "p18",
+   "gostoso",
+   -55
+  ],
+  [
+   "p19",
+   "gostoso",
+   -6
+  ]
+ ],
+ "carimbos": []
+}

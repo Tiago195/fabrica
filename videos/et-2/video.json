@@ -1,0 +1,207 @@
+{
+ "titulo": "Autópsia do ET — parte 2",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "formato": "vertical",
+ "original": true,
+ "folga_final": 80,
+ "falas": [
+  "fantastico",
+  "parou",
+  "compra",
+  "luta",
+  "bom",
+  "fox",
+  "sucesso",
+  "paises",
+  "censura",
+  "real",
+  "edicao",
+  "ninguem",
+  "japao",
+  "manipulada",
+  "errado",
+  "nada",
+  "onze"
+ ],
+ "marcos": {
+  "fantastico": [
+   "brasil",
+   "exclusividade",
+   "fantastico"
+  ],
+  "parou": [
+   "autopsia",
+   "parou"
+  ],
+  "compra": [
+   "nov",
+   "comprou"
+  ],
+  "luta": [
+   "recuperar",
+   "emissora",
+   "revender",
+   "desconfianca"
+  ],
+  "bom": [
+   "bom"
+  ],
+  "fox": [
+   "varios",
+   "fox",
+   "especial",
+   "frakes",
+   "apresentador"
+  ],
+  "sucesso": [
+   "sucesso",
+   "reprisado",
+   "audiencia",
+   "fome"
+  ],
+  "paises": [
+   "paises",
+   "reino",
+   "channel"
+  ],
+  "censura": [
+   "censura",
+   "borrado"
+  ],
+  "real": [
+   "alienigena",
+   "fant2",
+   "real"
+  ],
+  "edicao": [
+   "especialistas",
+   "autentica",
+   "desconfiar"
+  ],
+  "ninguem": [
+   "ninguem",
+   "cinegrafista",
+   "negava",
+   "privacidade"
+  ],
+  "japao": [
+   "japao",
+   "pouco",
+   "escondeu",
+   "jurou"
+  ],
+  "manipulada": [
+   "consultados",
+   "naoacreditavam",
+   "manipulada",
+   "autenticaram"
+  ],
+  "errado": [
+   "errado",
+   "certo"
+  ],
+  "nada": [
+   "descrenca",
+   "ninguem2",
+   "tumulto",
+   "explicacoes",
+   "nada"
+  ],
+  "onze": [
+   "onze",
+   "real2",
+   "m2006",
+   "abriu"
+  ]
+ },
+ "cenas": [
+  [
+   "c1",
+   "fantastico",
+   null
+  ],
+  [
+   "c2",
+   "parou",
+   0
+  ],
+  [
+   "c3",
+   "compra",
+   0
+  ],
+  [
+   "c4",
+   "luta",
+   0
+  ],
+  [
+   "c5",
+   "bom",
+   0
+  ],
+  [
+   "c6",
+   "fox",
+   0
+  ],
+  [
+   "c7",
+   "sucesso",
+   0
+  ],
+  [
+   "c8",
+   "paises",
+   0
+  ],
+  [
+   "c9",
+   "censura",
+   0
+  ],
+  [
+   "c10",
+   "real",
+   0
+  ],
+  [
+   "c11",
+   "edicao",
+   0
+  ],
+  [
+   "c12",
+   "ninguem",
+   0
+  ],
+  [
+   "c13",
+   "japao",
+   0
+  ],
+  [
+   "c14",
+   "manipulada",
+   0
+  ],
+  [
+   "c15",
+   "errado",
+   0
+  ],
+  [
+   "c16",
+   "nada",
+   0
+  ],
+  [
+   "c17",
+   "onze",
+   0
+  ]
+ ],
+ "carimbos": []
+}

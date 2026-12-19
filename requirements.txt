@@ -1,0 +1,10 @@
+numpy
+scipy
+soundfile
+sherpa-onnx
+pillow
+opencv-python-headless
+praat-parselmouth
+yt-dlp
+fonttools
+brotli

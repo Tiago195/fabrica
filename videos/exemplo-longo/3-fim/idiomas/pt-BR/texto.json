@@ -1,0 +1,12 @@
+{
+ "idioma": "pt-BR",
+ "capitulo": "Final",
+ "direcao": "Teste",
+ "falas": {
+  "a": "E este é / o [mostra]final.<destaque>",
+  "b": "A bactéria<bacteria> / [liga]foge<perigo> / e tudo se junta."
+ },
+ "textos": {
+  "titulo": "FINAL"
+ }
+}

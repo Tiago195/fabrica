@@ -1,0 +1,180 @@
+{
+ "titulo": "Arca de Noé — parte 3",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "formato": "metade",
+ "original": true,
+ "folga_final": 60,
+ "falas": [
+  "pedra",
+  "historia",
+  "finkel",
+  "tamanho",
+  "conta",
+  "redondo",
+  "babilonia",
+  "memoria",
+  "tamandare",
+  "marnegro",
+  "povos",
+  "medo",
+  "pergunta"
+ ],
+ "marcos": {
+  "pedra": [
+   "pedra",
+   "rapido"
+  ],
+  "historia": [
+   "diluvio",
+   "conhece"
+  ],
+  "finkel": [
+   "m2014",
+   "museu",
+   "tabuleta",
+   "mesopotamia",
+   "mil"
+  ],
+  "tamanho": [
+   "celular"
+  ],
+  "conta": [
+   "homem",
+   "deus",
+   "inundacao",
+   "barco",
+   "animais",
+   "dois"
+  ],
+  "redondo": [
+   "chocado",
+   "redondo",
+   "cesto",
+   "taxi",
+   "ponta"
+  ],
+  "babilonia": [
+   "babilonia",
+   "judeu",
+   "exilio",
+   "seculo"
+  ],
+  "memoria": [
+   "real",
+   "memoria",
+   "naoacredita",
+   "muitagente"
+  ],
+  "tamandare": [
+   "mundo",
+   "brasil",
+   "tupinambas",
+   "tamandare",
+   "palmeira",
+   "cidade",
+   "pernambuco"
+  ],
+  "marnegro": [
+   "hipotese",
+   "marnegro",
+   "enorme",
+   "anos",
+   "hip2",
+   "consenso"
+  ],
+  "povos": [
+   "povos",
+   "nunca",
+   "contaram",
+   "aguamundo",
+   "sobrevivendo",
+   "louco"
+  ],
+  "medo": [
+   "medo",
+   "esperanca"
+  ],
+  "pergunta": [
+   "madeira",
+   "pedra2",
+   "arca",
+   "muda",
+   "comenta"
+  ]
+ },
+ "cenas": [
+  [
+   "t1",
+   "pedra",
+   null
+  ],
+  [
+   "t2",
+   "historia",
+   0
+  ],
+  [
+   "t3",
+   "finkel",
+   0
+  ],
+  [
+   "t4",
+   "tamanho",
+   0
+  ],
+  [
+   "t5",
+   "conta",
+   0
+  ],
+  [
+   "t6",
+   "redondo",
+   0
+  ],
+  [
+   "t7",
+   "babilonia",
+   0
+  ],
+  [
+   "t8",
+   "memoria",
+   0
+  ],
+  [
+   "t9",
+   "tamandare",
+   0
+  ],
+  [
+   "t9b",
+   "tamandare",
+   98
+  ],
+  [
+   "t10",
+   "marnegro",
+   0
+  ],
+  [
+   "t11",
+   "povos",
+   0
+  ],
+  [
+   "t12",
+   "medo",
+   0
+  ],
+  [
+   "t13",
+   "pergunta",
+   0
+  ]
+ ],
+ "carimbos": []
+}

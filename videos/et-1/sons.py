@@ -1,0 +1,22 @@
+"""Efeitos discretos por baixo da voz do Peter + papel nas trocas de modo."""
+m=marco
+MODOS=[3.6,14.47,18.37,31.7,44.77,55.97,82.77,87.4,110.67]   # trocas: dividido/cheio/vídeo
+for t in MODOS: E_(int(t*30)-5,rasga(),.32,'papel'); E_(int(t*30)-3,whoosh(.3,2200),.18,'papel')
+for k in range(3): E_(m(['youtube','rede','tiktok'][k])+4,pop(300+60*k),.3,'x')
+for i in range(6): E_(S['c2']+2+i*2+10,baque(),.18,'tv')
+E_(m('mundo')+7,carimbo(),.35,'parou'); E_(m('chocou'),pop(620),.3,'susto'); E_(m('traumatizou'),baque(),.4,'trauma')
+E_(m('real'),pop(500),.3,'real'); E_(m('real')+8,pop(560),.3,'oficial'); E_(m('et')+3,sino(784,1),.18,'et')
+E_(m('produtor')-2,sino(1047,.6),.15,'nota'); E_(m('cleveland')-6,whoosh(.3,2500),.25,'placa'); E_(m('cleveland')+6,baque(),.3,'placa')
+E_(m('rarissima')-6,whoosh(.3,2500),.25,'lata'); E_(m('elvis'),sino(1320,.7),.15,'nota')
+E_(m('parada')-8,riser(.5),.18,'caixa'); E_(m('naoera'),carimbo(),.45,'naoera'); E_(m('roswell'),pop(420),.3,'ros'); E_(m('m1947'),pop(320),.3,'cal')
+E_(m('decada')-4,pop(400),.3,'cal'); E_(m('segredo'),carimbo(),.4,'secreto'); E_(m('manhattan')-8,baque(),.35,'bomba')
+E_(m('telefonema')-4,tom(1400,1400,.6,30)*.5,.22,'trim'); E_(m('general')-6,whoosh(.4,2000),.3,'general')
+E_(m('queda')-6,baque(),.45,'queda'); E_(m('correndo')-10,whoosh(.5,1800),.2,'corre')
+E_(m('naoera')-8,whoosh(.4,1500),.3,'disco'); E_(m('naoera')+6,baque(),.5,'disco'); E_(m('humana'),carimbo(),.4,'humana')
+E_(m('corpos')-4,baque(),.3,'maca'); E_(m('corpos')+1,baque(),.25,'maca'); E_(m('naohumanos'),pop(260),.3,'mao')
+E_(m('projetor')-8,whoosh(.3,2000),.25,'proj'); E_(m('tava')-6,tom(60,60,1.5,4)*.3,.25,'liga'); E_(m('autopsia2'),baque(),.35,'susto')
+E_(m('data')-4,pop(500),.3,'lupa'); E_(m('batia'),sino(1047,.9),.22,'ok'); E_(m('m1947b'),pop(700),.3,'ok')
+E_(m('cinquenta')-2,pop(420),.3,'cal'); E_(m('dezessete'),carimbo(),.35,'17')
+E_(m('aceitou'),sino(988,.7),.2,'ok'); E_(m('valor')-4,whoosh(.3,2500),.25,'preco'); E_(m('valor')+6,baque(),.35,'preco')
+E_(m('londres')-6,whoosh(.8,1500),.25,'aviao'); E_(m('imprevistos'),carimbo(),.5,'imprevistos')
+E_(S['fim']-78,rasga(),.32,'papel'); E_(S['fim']-70,baque(),.4,'parte2'); E_(S['fim']-66,sino(1047,1),.22,'parte2')

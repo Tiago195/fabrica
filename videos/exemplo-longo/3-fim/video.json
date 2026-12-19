@@ -1,0 +1,32 @@
+{
+ "titulo": "3-fim",
+ "estilo": "papel",
+ "formato": "horizontal",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "folga_final": 12,
+ "falas": [
+  "a",
+  "b"
+ ],
+ "marcos": {
+  "a": [
+   "mostra"
+  ],
+  "b": [
+   "liga"
+  ]
+ },
+ "cenas": [
+  [
+   "c1a",
+   "a",
+   null
+  ],
+  [
+   "c1b",
+   "b",
+   -3
+  ]
+ ]
+}

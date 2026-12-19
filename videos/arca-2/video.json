@@ -1,0 +1,268 @@
+{
+ "titulo": "Arca de Noé — parte 2",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "formato": "metade",
+ "original": true,
+ "folga_final": 80,
+ "falas": [
+  "gancho",
+  "freio",
+  "pedra",
+  "broca",
+  "vulcao",
+  "algo",
+  "carbono",
+  "datacao",
+  "radar",
+  "lab",
+  "equipe",
+  "campanha",
+  "revisao",
+  "ligacao",
+  "wyoming",
+  "afunda",
+  "compara",
+  "amostra",
+  "prova",
+  "opiniao",
+  "respeito",
+  "povos"
+ ],
+ "marcos": {
+  "gancho": [
+   "petrificada",
+   "calma"
+  ],
+  "freio": [
+   "freio",
+   "outro"
+  ],
+  "pedra": [
+   "petr2",
+   "pedra"
+  ],
+  "broca": [
+   "muita",
+   "quebra"
+  ],
+  "vulcao": [
+   "tendurek",
+   "vulcao",
+   "rocha"
+  ],
+  "algo": [
+   "algo",
+   "naomostra"
+  ],
+  "carbono": [
+   "carbono",
+   "antiga",
+   "naturais"
+  ],
+  "datacao": [
+   "medir",
+   "datacao"
+  ],
+  "radar": [
+   "radar",
+   "diferenca",
+   "parede",
+   "madeira3",
+   "rocha3",
+   "agua"
+  ],
+  "lab": [
+   "amostra",
+   "laboratorio"
+  ],
+  "equipe": [
+   "comunicado",
+   "propria",
+   "acredita"
+  ],
+  "campanha": [
+   "campanha",
+   "mentindo"
+  ],
+  "revisao": [
+   "naopassou",
+   "revisao",
+   "independentes"
+  ],
+  "ligacao": [
+   "naoexiste",
+   "durupinar",
+   "arcagen"
+  ],
+  "wyoming": [
+   "engenharia",
+   "wyoming",
+   "m1909",
+   "m137"
+  ],
+  "afunda": [
+   "entortava",
+   "vazava",
+   "bombas",
+   "afundou",
+   "m1924"
+  ],
+  "compara": [
+   "barco",
+   "m157",
+   "milhares",
+   "semigual"
+  ],
+  "amostra": [
+   "m1988",
+   "fisica",
+   "inverno",
+   "m2027"
+  ],
+  "prova": [
+   "prova",
+   "microscopio",
+   "trabalhada",
+   "mao",
+   "datacao2",
+   "repetindo",
+   "pisos",
+   "muda"
+  ],
+  "opiniao": [
+   "geologica",
+   "provavel"
+  ],
+  "respeito": [
+   "respeito",
+   "testando",
+   "amostra2",
+   "lab2",
+   "publicar",
+   "grito",
+   "dado"
+  ],
+  "povos": [
+   "povos",
+   "nunca",
+   "contaram",
+   "aguamundo",
+   "sobrevivendo"
+  ]
+ },
+ "cenas": [
+  [
+   "s1",
+   "gancho",
+   null
+  ],
+  [
+   "s2",
+   "freio",
+   0
+  ],
+  [
+   "s3",
+   "pedra",
+   0
+  ],
+  [
+   "s4",
+   "broca",
+   0
+  ],
+  [
+   "s5",
+   "vulcao",
+   0
+  ],
+  [
+   "s6",
+   "algo",
+   0
+  ],
+  [
+   "s7",
+   "carbono",
+   0
+  ],
+  [
+   "s8",
+   "datacao",
+   0
+  ],
+  [
+   "s9",
+   "radar",
+   0
+  ],
+  [
+   "s10",
+   "lab",
+   0
+  ],
+  [
+   "s11",
+   "equipe",
+   0
+  ],
+  [
+   "s12",
+   "campanha",
+   0
+  ],
+  [
+   "s13",
+   "revisao",
+   0
+  ],
+  [
+   "s14",
+   "ligacao",
+   0
+  ],
+  [
+   "s15",
+   "wyoming",
+   0
+  ],
+  [
+   "s16",
+   "afunda",
+   0
+  ],
+  [
+   "s17",
+   "compara",
+   0
+  ],
+  [
+   "s18",
+   "amostra",
+   0
+  ],
+  [
+   "s19",
+   "prova",
+   0
+  ],
+  [
+   "s20",
+   "opiniao",
+   0
+  ],
+  [
+   "s21",
+   "respeito",
+   0
+  ],
+  [
+   "s22",
+   "povos",
+   0
+  ]
+ ],
+ "carimbos": []
+}

@@ -1,0 +1,12 @@
+{
+ "idioma": "en",
+ "capitulo": "Opening",
+ "direcao": "Teste",
+ "falas": {
+  "a": "This is the / [mostra]opening<destaque> block.",
+  "b": "Here the fever<perigo> / [liga]heats up<perigo> / the wide screen."
+ },
+ "textos": {
+  "titulo": "OPENING"
+ }
+}

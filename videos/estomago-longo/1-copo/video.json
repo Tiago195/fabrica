@@ -1,0 +1,7 @@
+{
+ "titulo": "O copo", "estilo": "papel", "formato": "horizontal", "mestre": "pt-BR", "fps": 30, "folga_final": 40,
+ "falas": ["australia","copo","bacterias","bebe","ninguem","porque","provar","entender","come","prepara"],
+ "marcos": {"australia":["australia"],"copo":["copo"],"bacterias":["bacterias","paciente"],"bebe":["respira","bebe","tudo"],"ninguem":["mandou","sabia"],"porque":["faria"],"provar":["provar","serio"],"entender":["entender","estranha"],"come":["come"],"prepara":["prepara","literal"]},
+ "cenas": [["c1a","australia",null],["c1b","copo",-4],["c1c","bacterias",-4],["c1d","bebe",-4],["c1e","ninguem",-4],["c1f","porque",-4],["c1g","provar",-4],["c1h","entender",-5],["c1i","come",-4],["c1j","prepara",-4]],
+ "carimbos": [["tudo","c1e"],["come","c1j"]]
+}

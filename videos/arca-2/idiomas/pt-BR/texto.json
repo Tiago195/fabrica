@@ -1,0 +1,31 @@
+{
+ "idioma": "pt-BR",
+ "direcao": "Voz original do vídeo (Peter, Ei Nerd).",
+ "falas": {
+  "gancho": "Ah, Peter, / mas a broca quebrou, / então é [petrificada]madeira petrificada.<destaque> / [calma]Calma, rapaz.<perigo>",
+  "freio": "Agora a gente vai / colocar o pé no [freio]freio aí / e olhar pro [outro]outro lado.<destaque>",
+  "pedra": "[petr2]Madeira petrificada / é madeira / que virou [pedra]pedra.<destaque>",
+  "broca": "Só que [muita]muita coisa / [quebra]quebra a broca.<perigo>",
+  "vulcao": "E sabe onde / o Durupinar fica? / No flanco do [tendurek]Tendürek, / que é um [vulcao]vulcão.<perigo> / [rocha]Rocha vulcânica<destaque> / também pode ser / dura pra caraca.",
+  "algo": "Uma broca quebrada / mostra que tem / [algo]algo duro<destaque> / lá embaixo. / [naomostra]Não mostra o que é,<perigo>",
+  "carbono": "O [carbono]carbono / tem o mesmo problema. / Mais carbono dentro / do que fora / pode vir de [antiga]madeira antiga,<destaque> / sim, pode vir. / Mas também pode vir / de [naturais]processos naturais<acido> / do solo.",
+  "datacao": "E atenção, / [medir]medir quantidade<destaque> / de carbono / não é a mesma coisa / que fazer [datacao]datação<gel> / por carbono.",
+  "radar": "Mas e o [radar]radar, Peter? / O radar mostra / que tem [diferenca]diferença<destaque> / no subsolo. / Mas ele não diz / se aquilo é [parede]parede, / [madeira3]madeira, / [rocha3]rocha, / [agua]água, / nada.<perigo>",
+  "lab": "Pra saber, / só com [amostra]amostra física<destaque> / analisada / em [laboratorio]laboratório.<gel>",
+  "equipe": "E tem outro / ponto importante: / a maior parte / dessa novidade / vem de [comunicado]comunicado / da [propria]própria equipe.<destaque> / O Andrew Jones / fala abertamente / que [acredita]acredita / que ali tá a arca.",
+  "campanha": "E o projeto tem / [campanha]campanha de arrecadação<destaque> / de dinheiro / pra continuar / as pesquisas. / Isso não quer dizer / que eles estão [mentindo]mentindo,",
+  "revisao": "Mas quer dizer / que o material / ainda [naopassou]não passou / pela [revisao]revisão<destaque> / de outros cientistas / [independentes]independentes,",
+  "ligacao": "Então até agora / [naoexiste]não existe evidência<perigo> / estabelecida / ligando [durupinar]Durupinar / à [arcagen]arca do Gênesis.",
+  "wyoming": "E tem a questão / da [engenharia]engenharia, né? / O maior navio / de madeira / da era moderna / foi a escuna americana / [wyoming]Wyoming,<destaque> / lançada em [m1909]1909. / Ela tinha uns / [m137]137 metros<destaque> / de comprimento.",
+  "afunda": "Ela [entortava]entortava no mar<perigo> / e [vazava]vazava / tanta água, / precisava de [bombas]bombas / funcionando / o tempo todo. / Ela [afundou]afundou<perigo> / em [m1924]1924.",
+  "compara": "Um [barco]barco de madeira / de [m157]157 metros,<destaque> / [milhares]milhares de anos atrás, / seria um feito / [semigual]sem igual<destaque> / na história.",
+  "amostra": "A boa notícia é que, / pela primeira vez / desde [m1988]1988, / tem [fisica]amostra física<destaque> / saindo de lá de dentro. / As análises / de laboratório / vão rolar / ao longo do [inverno]inverno / e a publicação / dos resultados / tá prevista / pra [m2027]2027,<destaque> / a gente vai saber.",
+  "prova": "E o que precisa aparecer / pra virar [prova]prova de verdade?<destaque> / Madeira identificada / no [microscopio]microscópio. / Madeira [trabalhada]trabalhada, / cortada por [mao]mão humana. / Uma [datacao2]datação por carbono / segura, / estrutura se [repetindo]repetindo / em camadas, / tipo [pisos]pisos, / divisórias. / Aí a conversa / [muda]muda completamente.<destaque>",
+  "opiniao": "Na minha visão, / a explicação [geologica]geológica<acido> / ainda é [provavel]mais provável.",
+  "respeito": "Mas eu [respeito]respeito / uma coisa / nessa expedição. / Eles estão [testando]testando, / estão tirando [amostra2]amostra, / mandando pro [lab2]laboratório, / prometendo [publicar]publicar. / É assim que funciona. / Não é no [grito]grito,<perigo> / é no [dado]dado.<destaque>",
+  "povos": "Mas não é louco / quando a gente percebe / que os [povos]povos / [nunca]nunca se encontraram, / e [contaram]contaram histórias parecidas / sobre [aguamundo]água cobrindo o mundo<gel> / e alguém [sobrevivendo]sobrevivendo."
+ },
+ "textos": {
+  "x": "x"
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "idioma": "en",
+ "capitulo": "The end",
+ "direcao": "Teste",
+ "falas": {
+  "a": "And this is / the [mostra]end.<destaque>",
+  "b": "The germ<bacteria> / [liga]runs away<perigo> / and it all comes together."
+ },
+ "textos": {
+  "titulo": "THE END"
+ }
+}

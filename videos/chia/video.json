@@ -1,0 +1,7 @@
+{
+ "titulo": "Chia todos os dias", "estilo": "papel", "mestre": "pt-BR", "fps": 30, "folga_final": 40,
+ "falas": ["surpresa","corpo","dias","calcio","fibra","agua","gel","satisfeito","ovo","salmao","inflama","tomate","banana","colher","glicemia","colesterol","cheiro","comida","crua","hidratar","gostoso","segue"],
+ "marcos": {"surpresa":["surpreender"],"corpo":["corpo"],"dias":["chia","dias"],"calcio":["vezes","leite"],"fibra":["fibras","aveia"],"agua":["absorver","agua"],"gel":["gel","estomago"],"satisfeito":["satisfeito","tempo"],"ovo":["proteinas","ovo"],"salmao":["omega","salmao"],"inflama":["inflamacao"],"tomate":["tomate"],"banana":["dobro","banana"],"colher":["colher","digestao"],"glicemia":["glicemia","saciedade"],"colesterol":["colesterol","pressao"],"cheiro":["cheiro","gosto"],"comida":["comida","doce"],"crua":["crua"],"hidratar":["hidratar","vinte","potencializar"],"gostoso":["gostosa","gostoso","saude"],"segue":["segue"]},
+ "cenas": [["q1","surpresa",null],["q2","corpo",-2],["q3","dias",-3],["q4","calcio",-3],["q5","fibra",-2],["q6","agua",-3],["q7","gel",-2],["q8","satisfeito",-2],["q9","ovo",-3],["q10","salmao",-2],["q11","inflama",-2],["q12","tomate",-3],["q13","banana",-2],["q14","colher",-3],["q15","glicemia",-2],["q16","colesterol",-3],["q17","cheiro",-3],["q18","comida",-3],["q19","crua",-3],["q20","hidratar",-3],["q21","gostoso",-3],["q22","segue",-3]],
+ "carimbos": []
+}

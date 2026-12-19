@@ -1,0 +1,7 @@
+{
+ "titulo": "A armadura de gosma", "estilo": "papel", "formato": "horizontal", "mestre": "pt-BR", "fps": 30, "folga_final": 30,
+ "falas": ["muco","meleca","nojento","ataca","soltam","limao","puf","calmaria","queria","azulejo","cantinhos","desgasta","obra","semana","perfeito","errados"],
+ "marcos": {"muco":["parede","muco"],"meleca":["meleca","grudenta"],"nojento":["nojento","protege"],"ataca":["assim","ataca"],"soltam":["soltam","bicarbonato"],"limao":["cozinha","borbulha"],"puf":["gotinha","encontra","puf","perde"],"calmaria":["tempestade","coladinho","calmaria"],"queria":["bacteria","queria"],"azulejo":["apertadas","azulejo"],"cantinhos":["passa"],"desgasta":["desgasta"],"obra":["obra","nascem","dias"],"semana":["hoje","passada"],"perfeito":["gosma","rejunte","reforma","perfeito"],"errados":["nenhuma","errados"]},
+ "cenas": [["c3a","muco",null],["c3b","meleca",-4],["c3c","nojento",-4],["c3d","ataca",-5],["c3e","soltam",-4],["c3f","limao",-3],["c3g","puf",-4],["c3h","calmaria",-4],["c3i","queria",-4],["c3j","azulejo",-5],["c3k","cantinhos",-4],["c3l","desgasta",-4],["c3m","obra",-4],["c3n","semana",-4],["c3o","perfeito",-5],["c3p","errados",-4]],
+ "carimbos": [["protege","c3d"],["azulejo","c3k"],["obra","c3n"],["muco","c3b"],["puf","c3h"]]
+}

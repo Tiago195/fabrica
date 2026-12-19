@@ -1,0 +1,194 @@
+{
+ "titulo": "Autópsia do ET — parte 3",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "formato": "vertical",
+ "original": true,
+ "folga_final": 80,
+ "falas": [
+  "armacao",
+  "falsificou",
+  "esperto",
+  "reconstruir",
+  "londres",
+  "atores",
+  "file",
+  "recheio",
+  "chefe",
+  "lixo",
+  "rapido",
+  "mendigo",
+  "custo",
+  "antes",
+  "pergunta"
+ ],
+ "marcos": {
+  "armacao": [
+   "m2006",
+   "abriu",
+   "armacao"
+  ],
+  "falsificou": [
+   "falsificou",
+   "vendeu",
+   "vhs",
+   "esperou",
+   "programa",
+   "lucrar"
+  ],
+  "esperto": [
+   "esperto",
+   "existia",
+   "rolo",
+   "deteriorado",
+   "cinquenta",
+   "umano",
+   "podre"
+  ],
+  "reconstruir": [
+   "dever",
+   "preco"
+  ],
+  "londres": [
+   "cenario",
+   "londres"
+  ],
+  "atores": [
+   "atores",
+   "melaris",
+   "farsa"
+  ],
+  "file": [
+   "et",
+   "fajuto",
+   "humphreys"
+  ],
+  "recheio": [
+   "tres",
+   "duas",
+   "gesso",
+   "ocos",
+   "geleia",
+   "cerebro",
+   "visceras",
+   "porco"
+  ],
+  "chefe": [
+   "chefe"
+  ],
+  "lixo": [
+   "picados",
+   "cacamba"
+  ],
+  "rapido": [
+   "suspeitar",
+   "rapido"
+  ],
+  "mendigo": [
+   "catou",
+   "dinheiro",
+   "cabelo",
+   "barba",
+   "motel",
+   "cinegrafista",
+   "sombras"
+  ],
+  "custo": [
+   "mil",
+   "emissoras",
+   "emissoras2",
+   "ninguem"
+  ],
+  "antes": [
+   "ias",
+   "fake",
+   "redes",
+   "click",
+   "perna",
+   "mundo"
+  ],
+  "pergunta": [
+   "hoje",
+   "esperto2"
+  ]
+ },
+ "cenas": [
+  [
+   "c1",
+   "armacao",
+   null
+  ],
+  [
+   "c2",
+   "falsificou",
+   0
+  ],
+  [
+   "c3",
+   "esperto",
+   0
+  ],
+  [
+   "c4",
+   "reconstruir",
+   0
+  ],
+  [
+   "c5",
+   "londres",
+   0
+  ],
+  [
+   "c6",
+   "atores",
+   0
+  ],
+  [
+   "c7",
+   "file",
+   0
+  ],
+  [
+   "c8",
+   "recheio",
+   0
+  ],
+  [
+   "c9",
+   "chefe",
+   0
+  ],
+  [
+   "c10",
+   "lixo",
+   0
+  ],
+  [
+   "c11",
+   "rapido",
+   0
+  ],
+  [
+   "c12",
+   "mendigo",
+   0
+  ],
+  [
+   "c13",
+   "custo",
+   0
+  ],
+  [
+   "c14",
+   "antes",
+   0
+  ],
+  [
+   "c15",
+   "pergunta",
+   0
+  ]
+ ],
+ "carimbos": []
+}
