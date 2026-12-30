@@ -18,11 +18,13 @@ for i in range(3): E_(m('pratos')-6+i*6+4,pop(330+80*i),.45,'prato',-.5+.5*i)
 E_(m('morrendo')-14,whoosh(.3),.3,'w'); E_(m('morrendo')-2,tom(95,55,.5,3),.6,'ronco'); E_(m('morrendo')+9,tom(80,48,.4,3),.45,'ronco')
 # 6 cidade
 E_(S['c6a'],whoosh(.3),.3,'w'); E_(m('teto')-8,pop(440),.45,'porta'); E_(m('teto'),sino(988,.6),.2,'porta')
-E_(m('inutil')-14,whoosh(.3),.28,'w'); E_(m('inutil')-2,carimbo(),.45,'inutil'); E_(m('nada')-26,whoosh(.7,3000),.35,'por cima')
+E_(m('forte')-42,whoosh(.3),.28,'w'); E_(m('forte')-2,carimbo(),.45,'forte'); E_(m('nada')-26,whoosh(.7,3000),.35,'por cima')
 # 7 cortina
 E_(S['c7a'],whoosh(.3),.3,'w'); E_(m('cortina')-5,whoosh(.3,5000),.45,'cortina'); E_(m('cortina')+3,baque(),.3,'cortina')
 # 8 trânsito
-E_(S['c8a'],whoosh(.3),.3,'w'); E_(m('transito')-4,corneta(392,.16),.2,'buzina',-.4); E_(m('transito')+5,corneta(466,.14),.18,'buzina',.4); E_(m('semaforo')-4,pop(360),.4,'semaforo',.4); E_(m('multa')-16,whoosh(.6,4000),.35,'voa'); E_(m('multa')-5,sino(1568,.3),.2,'apito'); E_(m('multa')-1,carimbo(),.45,'multa')
+E_(S['c8a'],whoosh(.3),.3,'w'); E_(m('transito')-2,carimbo(),.4,'zero'); E_(m('nadar')-11,whoosh(.3),.3,'w'); E_(m('mar')-4,tom(240,520,.2,1.5),.16,'agua'); E_(m('tanto')-14,whoosh(.3),.3,'w')
+for k in range(5): E_(m('correr')-30+k*9,tom(150,100,.07,4),.3,'passo',.4)
+E_(m('quem')-14,whoosh(.3),.3,'w'); E_(m('quem'),pop(300),.35,'asa oferecida',.4); E_(m('quisesse')-2,carimbo(),.45,'nao')
 # 9 frio
 E_(S['c9a'],tom(300,900,max(.2,(m('dez')-S['c9a'])/30),1),.07,'subindo'); E_(m('frio')-4,sino(2093,.8),.14,'gelo'); E_(m('seis')-4,pop(300),.4,'menos seis',.4); E_(m('dez')-2,carimbo(),.35,'dez'); E_(m('dez'),sino(2637,.9),.12,'gelo')
 # 10 campeonato e tio

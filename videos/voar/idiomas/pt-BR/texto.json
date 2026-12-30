@@ -1,15 +1,33 @@
-{"idioma":"pt-BR","direcao":"Curiosidade divertida e imaginativa: se os humanos pudessem aprender a voar. Tom de quem está se divertindo imaginando as consequências.",
- "falas":{
- "gancho":"E se voar fosse / que nem andar / de [bicicleta]bicicleta?<destaque> / Qualquer um / [aprende]aprende.<gel>",
- "crianca":"Você ia começar / com [cinco]5 anos,<destaque> / de [capacete]capacete, / e a sua [mae]mãe gritando: / não passa / do [telhado]telhado!<perigo>",
- "colchao":"O primeiro [tombo]tombo<perigo> / ia ser feio, tá? / Por isso / a escola de voo / ia ter o chão / todo de [colchao]colchão.<gel>",
- "cansa":"Só que tem / um detalhe: / voar [cansa]cansa.<perigo> / Cansa [muito]muito. / Bater asa / ia ser tipo / subir [escada]escada / correndo / sem parar.",
- "cafe":"Seu café da manhã / ia ter três [pratos]pratos,<destaque> / e você ainda / ia chegar no trabalho / [morrendo]morrendo de fome.<perigo>",
- "cidade":"Agora olha a cidade. / Prédio ia ter / porta no [teto]teto.<destaque> / Escada? / Quase [inutil]inútil. / Muro? / Não serve / pra [nada]nada.",
- "janela":"E quem mora / no vigésimo andar / ia comprar / muita [cortina]cortina.<destaque>",
- "transito":"E o céu / ia ter [transito]trânsito,<perigo> / com faixa, / [semaforo]semáforo / e [multa]multa / pra quem voa / rápido demais.",
- "frio":"Só que / quanto mais alto, / mais [frio]frio.<gel> / A cada mil metros / cai uns [seis]6 graus.<gel> / Então 30 graus / na praia / vira [dez]10<gel> / lá a 3 mil metros.",
- "esporte":"Ia ter campeonato / de [mergulho]mergulho<destaque> no céu, / maratona aérea, / e o seu [tio]tio<destaque> jurando / que já voou / até outra cidade / sem [pousar]pousar.",
- "real":"E olha / que loucura: / a gente já / chegou [perto]perto. / Em [ano]1988,<destaque> / um avião movido / só a [pedal]pedal / voou [cento]115 quilômetros<destaque> / sobre o mar / da Grécia.",
- "fim":"Ninguém / ganhou [asa]asa. / A gente / aprendeu a [construir]construir uma.<destaque> / E você, / ia aprender a voar / ou ia ficar / no [chao]chão?<destaque>"},
- "textos":{"aula":"AULA 1","andar":"20º ANDAR","escola":"ESCOLA DE VOO","teto":"ENTRADA","inutil":"INÚTIL","multa":"MULTA","alt":"3.000 m","g30":"30°","g10":"10°","ano":"1988","km":"115 KM","ou":"VOAR OU FICAR?"}}
+{
+ "idioma": "pt-BR",
+ "direcao": "Curiosidade divertida e imaginativa: se os humanos pudessem aprender a voar. Tom de quem está se divertindo imaginando as consequências.",
+ "falas": {
+  "gancho": "E se voar fosse / que nem andar / de [bicicleta]bicicleta?<destaque> / Qualquer um / [aprende]aprende.<gel>",
+  "crianca": "Você ia começar / com [cinco]5 anos,<destaque> / de [capacete]capacete, / e a sua [mae]mãe gritando: / não passa / do [telhado]telhado!<perigo>",
+  "colchao": "O primeiro [tombo]tombo<perigo> / ia ser feio, tá? / Por isso / a escola de voo / ia ter o chão / todo de [colchao]colchão.<gel>",
+  "cansa": "Só que tem / um detalhe: / voar [cansa]cansa.<perigo> / Cansa [muito]muito. / Bater asa / ia ser tipo / subir [escada]escada / correndo / sem parar.",
+  "cafe": "Seu café da manhã / ia ter três [pratos]pratos,<destaque> / e mesmo assim / você ia pousar / [morrendo]morrendo de fome.<perigo>",
+  "cidade": "Agora olha a cidade. / Prédio ia ter / porta no [teto]teto.<destaque> / Escada? / Ia continuar / firme e [forte]forte. / Muro? / Não serve / pra [nada]nada.",
+  "janela": "E quem mora / no vigésimo andar / ia comprar / muita [cortina]cortina.<destaque>",
+  "transito": "E [transito]trânsito<perigo> no céu? / Esquece. / A gente sabe [nadar]nadar / e ninguém pega / engarrafamento / no [mar]mar.<gel> / Voar cansa [tanto]tanto / que ia ser igual [correr]correr:<destaque> / muita gente sabe, / pouca gente [faz]faz. / E ia ter [quem]quem / nem [quisesse]quisesse aprender.",
+  "frio": "Só que / quanto mais alto, / mais [frio]frio.<gel> / A cada mil metros / cai uns [seis]6 graus.<gel> / Então 30 graus / na praia / vira [dez]10<gel> / lá a 3 mil metros.",
+  "esporte": "Ia ter campeonato / de [mergulho]mergulho<destaque> no céu, / maratona aérea, / e o seu [tio]tio<destaque> jurando / que já voou / até outra cidade / sem [pousar]pousar.",
+  "real": "E olha / que loucura: / a gente já / chegou [perto]perto. / Em [ano]1988,<destaque> / um avião movido / só a [pedal]pedal / voou [cento]115 quilômetros<destaque> / sobre o mar / da Grécia.",
+  "fim": "Ninguém / ganhou [asa]asa. / A gente / aprendeu a [construir]construir uma.<destaque> / E você, / ia aprender a voar / ou ia ficar / no [chao]chão?<destaque>"
+ },
+ "textos": {
+  "aula": "AULA 1",
+  "andar": "20º ANDAR",
+  "escola": "ESCOLA DE VOO",
+  "teto": "ENTRADA",
+  "alt": "3.000 m",
+  "g30": "30°",
+  "g10": "10°",
+  "ano": "1988",
+  "km": "115 KM",
+  "ou": "VOAR OU FICAR?",
+  "forte": "FIRME E FORTE",
+  "zero": "ZERO ENGARRAFAMENTO",
+  "nao": "NÃO, OBRIGADO"
+ }
+}

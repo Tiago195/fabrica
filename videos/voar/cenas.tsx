@@ -144,7 +144,7 @@ const c5a = ({f}: F) => {
 
 /* 6: a cidade: porta no teto, escada inútil, muro que não serve */
 const c6a = ({f}: F) => {
-  const teto = marco('teto') - 8, inu = marco('inutil') - 14, muro = marco('nada') - 26;
+  const teto = marco('teto') - 8, inu = marco('forte') - 42, muro = marco('nada') - 26;
   if (f < inu) { const k = mola(f, S.c6a + 5, 10), pousa = ip(f, [S.c6a, marco('teto') + 8], [0, 1], Easing.out(Easing.cubic));
     return <Palco f={f - S.c6a} d={inu - S.c6a} z={[1, 1.1]} o="55% 60%" bg="#8fd0ee"><Ceu f={f} vel={.7} /><Cam>
       <Predio x={40} y={1420} w={250} h={800} cor="#c9545a" porta={k * .8} /><Predio x={350} y={1160} w={380} h={1100} cor="#e0a052" porta={k * 1.15} /><Predio x={790} y={1330} w={250} h={900} cor="#6a8fb5" porta={k * .8} />
@@ -155,9 +155,12 @@ const c6a = ({f}: F) => {
     </Cam></Palco>; }
   if (f < muro) return <Palco f={f - inu} d={muro - inu} z={[1, 1.08]} o="50% 65%" bg="#6b5d80"><Fundo c="#6b5d80" /><Cam>
     <g filter="url(#recorte)"><path d="M90 1700 h180 v-160 h180 v-160 h180 v-160 h180 v-160 h180 V1700z" fill="#b9a98a" stroke={L} strokeWidth={10} strokeLinejoin="round" /><path d="M120 1520 L900 830" stroke={L} strokeWidth={30} strokeLinecap="round" /><path d="M120 1520 L900 830" stroke="#8790a3" strokeWidth={14} strokeLinecap="round" />{[[210, 1440], [570, 1122], [860, 866]].map(([x, y]) => <path key={x} d={`M${x} ${y} v130`} stroke={L} strokeWidth={16} />)}</g>
-    <g stroke={CR} strokeWidth={5} fill="none" opacity={.95}>{[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M930 900 L${930 - 230 * cos(i * .39)} ${900 + 230 * sen(i * .39)}`} />)}{[70, 130, 195].map((r) => <path key={r} d={N(5).map((i) => `${i ? 'L' : 'M'}${930 - r * cos(i * .39)} ${900 + r * sen(i * .39)}`).join('')} />)}<path d="M180 1540 q70 40 90 0 q10 60 -80 90 M450 1380 q40 70 90 0" /></g>
-    <g transform={`translate(${800 + sen(f / 7) * 8},${1040 + sen(f / 9) * 40})`}><path d="M0 -140 V0" stroke={CR} strokeWidth={4} /><circle r={30} fill={L} />{N(8).map((i) => <path key={i} d={`M${i < 4 ? -20 : 20} ${-18 + (i % 4) * 12} l${i < 4 ? -34 : 34} ${-12 + (i % 4) * 8}`} stroke={L} strokeWidth={8} strokeLinecap="round" />)}<circle cx={-10} cy={-6} r={7} fill={CR} /><circle cx={10} cy={-6} r={7} fill={CR} /></g>
-    <Etiqueta f={f} em={marco('inutil') - 2} x={420} y={780} t={texto('inutil')} s={104} cor={VERM} r={-7} />
+    {(() => { const k = ip(f, [inu, muro], [0, 1]), p = passo(f - inu);
+      const degrau = (u: number) => ({x: 180 + u * 720, y: 1700 - Math.min(4, Math.floor(u * 4 + .5)) * 160});
+      const sobe = degrau(.1 + k * .34), desce = degrau(.98 - k * .3);
+      return <><Gente x={desce.x} y={desce.y - abs(sen(p / 2.6)) * 26} e={.56} {...MAE} humor="feliz" bE={20 + sen(p / 2.6) * 30} bD={20 - sen(p / 2.6) * 30} lx={-1} />
+        <Gente x={sobe.x} y={sobe.y - abs(sen(p / 2.4)) * 30} e={.56} roupa={AZ} pele="#8a5536" cabelo="#1c1416" humor="feliz" bE={30 - sen(p / 2.4) * 35} bD={30 + sen(p / 2.4) * 35} lx={1} /></>; })()}
+    <Etiqueta f={f} em={marco('forte') - 2} x={540} y={660} t={texto('forte')} s={64} cor={AM} r={-5} />
   </Cam></Palco>;
   const v = ip(f, [muro, S.c7a], [0, 1]), x = 120 + v * 840;
   return <Palco f={f - muro} d={S.c7a - muro} z={[1, 1.06]} o="50% 70%" bg="#8fd0ee"><Ceu f={f} /><Cam>
@@ -185,17 +188,43 @@ const c7a = ({f}: F) => {
         <Etiqueta f={f} em={S.c7a + 4} x={540} y={650} t={texto('andar')} s={72} cor={AM} r={-3} />
   </Cam></Palco>; };
 
-/* 8: trânsito no céu, semáforo e multa */
+/* 8: não ia ter trânsito: cansa demais, pouca gente voa, tem quem nem queira */
 const c8a = ({f}: F) => {
-  const tr = marco('transito') - 4, se = marco('semaforo') - 4, mu = marco('multa') - 5, rapido = ip(f, [mu - 20, mu + 22], [-260, 800], Easing.inOut(Easing.quad));
-  const fila = (y: number, dir: number, v: number, o: number) => N(4).map((i) => { const x = (((o + i * 340 + f * v) % 1360) + 1360) % 1360 - 140; return <Voador key={y + '-' + i} x={dir > 0 ? x : W - x} y={y + sen(f / 7 + i) * 10} e={.38} f={f} fase={i * 5} giro={dir * 52} {...GALERA[(i + (dir > 0 ? 0 : 2)) % 4]} humor={f > tr ? 'serio' : 'feliz'} lx={dir} />; });
-  return <Palco f={f - S.c8a} d={D('c8a')} z={[1, 1.07]} bg="#7cc3e6"><Ceu f={f} c="#7cc3e6" vel={.3} /><Cam>
-    {[960, 1290].map((y) => <path key={y} d={`M-200 ${y} H1300`} stroke={CR} strokeWidth={20} strokeDasharray="80 50" strokeDashoffset={-f * 2} />)}
-    {f >= tr - 30 && <g>{fila(940, 1, 4, 0)}{fila(1270, -1, 3, 170)}</g>}
-    {f >= se && <g transform={`translate(830,${600 + (1 - mola(f, se, 10)) * -700})`} filter="url(#recorte)"><ellipse cx={0} cy={20} rx={92} ry={108} fill={VERM} stroke={L} strokeWidth={9} /><path d="M-40 110 L-30 200 M40 110 L30 200" stroke={L} strokeWidth={8} /><rect x={-58} y={196} width={116} height={272} rx={30} fill={L} /><circle cy={246} r={36} fill="#ff5b45" /><circle cy={330} r={36} fill="#6b5a2a" /><circle cy={414} r={36} fill="#2c5a34" /></g>}
-    <g transform={`translate(${rapido},1620)`}>{[0, 1, 2].map((i) => <path key={i} d={`M${-190 - i * 30} ${-240 + i * 70} h-150`} stroke={CR} strokeWidth={16} strokeLinecap="round" />)}<Voador x={0} y={0} e={.55} f={f} bate={2.6} giro={62} {...HEROI} humor={f > mu ? 'choque' : 'feliz'} lx={1} /></g>
-    {f >= mu && <g transform={`translate(${ip(f, [mu, mu + 14], [-200, 240], Easing.out(Easing.quad))},0)`}><Voador x={0} y={1700} e={.62} f={f} bate={1.4} cor={CR} roupa="#2b3563" pele="#8a5536" cabelo="#1c1416" capacete humor="serio" lx={1} /></g>}
-    {f >= mu + 4 && <g transform={`translate(540,${1560}) rotate(-8) scale(${mola(f, mu + 4, 8)})`} filter="url(#recorte)"><path d="M-120 -130 H120 V130 l-30 -20 l-30 20 l-30 -20 l-30 20 l-30 -20 l-30 20 l-30 -20 l-30 20z" fill={CR} stroke={L} strokeWidth={9} strokeLinejoin="round" /><path d="M-76 20 H76 M-76 56 H40" stroke="#8790a3" strokeWidth={14} strokeLinecap="round" /><Idioma><Txt y={-46} s={56} c={VERM}>{texto('multa')}</Txt></Idioma></g>}
+  const nad = marco('nadar') - 11, tan = marco('tanto') - 14, que = marco('quem') - 14;
+  if (f < nad) { const tr = marco('transito');
+    return <Palco f={f - S.c8a} d={nad - S.c8a} z={[1, 1.07]} bg="#7cc3e6"><Ceu f={f} c="#7cc3e6" vel={.3} /><Cam>
+      {[1120, 1420].map((y) => <path key={y} d={`M-200 ${y} H1300`} stroke={CR} strokeWidth={20} strokeDasharray="80 50" strokeDashoffset={-f} />)}
+      <g transform="translate(720,800)" filter="url(#recorte)"><ellipse cx={0} cy={20} rx={92} ry={108} fill={VERM} stroke={L} strokeWidth={9} /><path d="M-40 110 L-30 200 M40 110 L30 200" stroke={L} strokeWidth={8} /><rect x={-58} y={196} width={116} height={272} rx={30} fill={L} /><circle cy={246} r={36} fill="#6b2a22" /><circle cy={330} r={36} fill={f % 20 < 12 ? '#ffd23f' : '#6b5a2a'} /><circle cy={414} r={36} fill="#2c5a34" />
+        <path d="M-60 -92 q10 -70 70 -66 q34 2 40 36 l34 12 l-34 10 q-12 40 -64 34 q-40 -4 -46 -26z" fill={GEL} stroke={L} strokeWidth={8} /><path d="M18 -130 q12 -8 22 0" stroke={L} strokeWidth={7} fill="none" /></g>
+      {[0, 1, 2].map((i) => { const t = ((f + i * 12) % 36) / 36; return <g key={i} transform={`translate(${790 + t * 90},${660 - t * 110}) scale(${.6 + t * .7})`} opacity={1 - t}><Txt s={60} c={CR}>z</Txt></g>; })}
+      <Etiqueta f={f} em={tr - 2} x={540} y={1640} t={texto('zero')} s={62} cor={AM} r={-4} />
+    </Cam></Palco>; }
+  if (f < tan) { const u = f - nad, x = 330 + u * 3.2, br = f * 9;
+    return <Palco f={u} d={tan - nad} z={[1.1, 1]} o="50% 65%" bg="#9fd9f2"><Fundo c="#9fd9f2" /><Cam>
+      <circle cx={860} cy={780} r={120} fill="#ffe08a" stroke={L} strokeWidth={9} /><Nuvenzinha x={220 + u} y={720} />
+      <path d="M-300 1150 H1400 V2300 H-300z" fill="#4aa9c9" stroke={L} strokeWidth={9} />
+      <g transform={`rotate(${sen(f / 8) * 5} ${x} 1360)`}><Gente x={x} y={1700} e={.9} {...HEROI} humor="feliz" bE={105 + sen(br / 30) * 65} bD={105 - sen(br / 30) * 65} lx={1} /></g>
+      <Mar f={f} y={1420} />
+      {[0, 1, 2, 3, 4].map((i) => <path key={i} d={`M${x - 170 - i * 110} ${1420 + (i % 2) * 34} q34 -30 68 0`} stroke={CR} strokeWidth={13} fill="none" strokeLinecap="round" opacity={1 - i * .18} />)}
+    </Cam></Palco>; }
+  if (f < que) { const u = f - tan, p = passo(u), cor = marco('correr') - 4, voa = ip(f, [tan, que], [0, 1]);
+    const parado = (x: number, i: number, extra: any) => <Voador x={x} y={1720} e={.56} f={f} abre={0} {...GALERA[i]} {...extra} />;
+    return <Palco f={u} d={que - tan} z={[1, 1.07]} o="50% 65%" bg="#8fd0ee"><Ceu f={f} vel={.6} /><Cam>
+      <path d="M-300 1650 Q260 1570 620 1630 T1400 1600 V2300 H-300z" fill="#8cc152" stroke={L} strokeWidth={9} />
+      <Voador x={820 - voa * 420} y={1150 + voa * 90 + sen(f / 4) * 26} e={.6} f={f} bate={.9} {...HEROI} pele="#d0604a" humor="frio" giro={-18} />
+      <Suor x={820 - voa * 420} y={790 + voa * 90} f={f} e={.9} />
+      {parado(190, 0, {humor: 'feliz', cabeca: sen(f / 11) * 6, lx: 1, ly: -1})}
+      {parado(500, 1, {humor: 'neutro', cabeca: -6, ly: -1})}
+      {f >= cor - 30 && <Gente x={ip(f, [cor - 30, que], [1180, 740])} y={1780 - abs(sen(p / 2)) * 40} e={.56} roupa="#e0762f" pele="#e8b48f" cabelo="#c9952f" humor="serio" bE={45 + sen(p / 2) * 60} bD={45 - sen(p / 2) * 60} cabeca={-7} lx={-1} />}
+    </Cam></Palco>; }
+  const u = f - que, nao = marco('quisesse') - 2, k = mola(f, que + 3, 10);
+  return <Palco f={u} d={S.c9a - que} z={[1, 1.08]} o="45% 70%" bg="#e9b05a"><Raios f={f} a="#e3a54f" b="#e9b05a" y={1450} v={-.4} /><Cam>
+    <g filter="url(#recorte)"><rect x={130} y={1080} width={480} height={600} rx={100} fill={VD} stroke={L} strokeWidth={10} /></g>
+    <Gente x={370} y={1700} e={1.05} {...GALERA[2]} humor={f > nao ? 'feliz' : 'serio'} bE={-34} bD={f > nao ? 100 + sen(f / 3) * 18 : -34} cabeca={f > nao ? sen(f / 4) * 9 : 0} lx={1} />
+    <g filter="url(#recorte)"><rect x={90} y={1540} width={560} height={220} rx={50} fill="#276a5a" stroke={L} strokeWidth={10} />{[90, 560].map((x) => <rect key={x} x={x} y={1380} width={90} height={300} rx={42} fill="#276a5a" stroke={L} strokeWidth={10} />)}</g>
+    <g transform={`translate(${(1 - k) * 600},0)`}><Gente x={890} y={1800} e={.82} {...HEROI} humor={f > nao ? 'choque' : 'feliz'} bE={95} bD={20} lx={-1} />
+      <g transform="translate(730,1370) scale(.9) translate(-82,385)"><Asa l={1} a={28} cor={AM} /></g></g>
+    <Etiqueta f={f} em={nao} x={540} y={780} t={texto('nao')} s={72} cor={AM} r={-5} />
   </Cam></Palco>; };
 
 /* 9: quanto mais alto, mais frio */
