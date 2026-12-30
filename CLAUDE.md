@@ -27,5 +27,6 @@ Ver README.md (`etapas/fabrica.py`, vídeos longos em blocos, vários idiomas).
 - Mandar o **vídeo pronto**, nunca imagens das cenas para aprovar.
 - A animação é o diferencial: capricho e **validação quadro a quadro em tamanho real** antes de entregar (skill animacao-papel).
   Ele já reclamou de animação "desleixada, feita de qualquer jeito".
+- Toda animação ou arte passa por um diretor (skill `diretor-papel`): plano, quadros e vídeo pronto.
 - Sem pessoas reais desenhadas, sem personagens/marcas com direito autoral, sem gore.
 - Uma melhoria da fábrica por vez; tudo o que mudar fica commitado neste repositório.

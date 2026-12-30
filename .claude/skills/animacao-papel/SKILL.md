@@ -7,6 +7,8 @@ description: Use sempre que for criar, refazer ou revisar a animação em estilo
 
 A animação é o diferencial do canal. O Tiago já recusou entregas "desleixadas, feitas de qualquer jeito" mais de uma vez. **Nenhum vídeo sai sem passar pela validação do fim desta skill.** Ele quer receber o vídeo pronto, não imagens das cenas para aprovar.
 
+**Diretor obrigatório:** use a skill `diretor-papel` antes de escrever as cenas, com os quadros validados e com o vídeo pronto.
+
 ## 1. O desenho tem que mostrar o que a frase diz
 - Leia a fala de cada cena e pergunte: *quem olha sem som entende?* Se a frase diz "havia corpos no lugar", **aparecem corpos**, não macas vazias.
 - Quase todo substantivo vira um objeto na tela, de preferência com etiqueta (estilo adesivo com fita crepe).
