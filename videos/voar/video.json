@@ -1,0 +1,143 @@
+{
+ "titulo": "E se os humanos pudessem aprender a voar?",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "folga_final": 62,
+ "falas": [
+  "gancho",
+  "crianca",
+  "colchao",
+  "cansa",
+  "cafe",
+  "cidade",
+  "janela",
+  "transito",
+  "frio",
+  "esporte",
+  "real",
+  "fim"
+ ],
+ "marcos": {
+  "gancho": [
+   "bicicleta",
+   "aprende"
+  ],
+  "crianca": [
+   "cinco",
+   "capacete",
+   "mae",
+   "telhado"
+  ],
+  "colchao": [
+   "tombo",
+   "colchao"
+  ],
+  "cansa": [
+   "cansa",
+   "muito",
+   "escada"
+  ],
+  "cafe": [
+   "pratos",
+   "morrendo"
+  ],
+  "cidade": [
+   "teto",
+   "inutil",
+   "nada"
+  ],
+  "janela": [
+   "cortina"
+  ],
+  "transito": [
+   "transito",
+   "semaforo",
+   "multa"
+  ],
+  "frio": [
+   "frio",
+   "seis",
+   "dez"
+  ],
+  "esporte": [
+   "mergulho",
+   "tio",
+   "pousar"
+  ],
+  "real": [
+   "perto",
+   "ano",
+   "pedal",
+   "cento"
+  ],
+  "fim": [
+   "asa",
+   "construir",
+   "chao"
+  ]
+ },
+ "cenas": [
+  [
+   "c1a",
+   "gancho",
+   null
+  ],
+  [
+   "c2a",
+   "crianca",
+   -2
+  ],
+  [
+   "c3a",
+   "colchao",
+   -3
+  ],
+  [
+   "c4a",
+   "cansa",
+   -4
+  ],
+  [
+   "c5a",
+   "cafe",
+   -3
+  ],
+  [
+   "c6a",
+   "cidade",
+   -2
+  ],
+  [
+   "c7a",
+   "janela",
+   -3
+  ],
+  [
+   "c8a",
+   "transito",
+   -3
+  ],
+  [
+   "c9a",
+   "frio",
+   -3
+  ],
+  [
+   "c10a",
+   "esporte",
+   -3
+  ],
+  [
+   "c11a",
+   "real",
+   -3
+  ],
+  [
+   "c12a",
+   "fim",
+   -3
+  ]
+ ],
+ "carimbos": []
+}
