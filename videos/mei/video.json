@@ -1,0 +1,288 @@
+{
+ "titulo": "O perdão das dívidas do MEI",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "folga_final": 62,
+ "falas": [
+  "gancho",
+  "pegadinha",
+  "lei",
+  "das",
+  "quantos",
+  "data",
+  "setembro",
+  "onde",
+  "fica",
+  "depois",
+  "automatico",
+  "urgente",
+  "parcelamento",
+  "condicao",
+  "atraso",
+  "alarme",
+  "fechou",
+  "aposenta",
+  "regra",
+  "conferir",
+  "espera",
+  "golpe",
+  "bonus",
+  "fim"
+ ],
+ "marcos": {
+  "gancho": [
+   "sumir",
+   "janeiro",
+   "taxa"
+  ],
+  "pegadinha": [
+   "toda",
+   "pegadinha",
+   "devolta"
+  ],
+  "lei": [
+   "lei",
+   "inss"
+  ],
+  "das": [
+   "das",
+   "dentro",
+   "some",
+   "juros",
+   "multa"
+  ],
+  "quantos": [
+   "gente",
+   "milhoes"
+  ],
+  "data": [
+   "data",
+   "venceu",
+   "agosto"
+  ],
+  "setembro": [
+   "setembro",
+   "fora"
+  ],
+  "onde": [
+   "receita",
+   "ativa",
+   "protestada",
+   "parcelada",
+   "perdoada"
+  ],
+  "fica": [
+   "icms",
+   "iss",
+   "continuam"
+  ],
+  "depois": [
+   "outubro",
+   "pagou",
+   "centavo"
+  ],
+  "automatico": [
+   "nao",
+   "justica",
+   "desistir",
+   "pedido"
+  ],
+  "parcelamento": [
+   "parcelamento",
+   "encerrado",
+   "misturado",
+   "dezembro"
+  ],
+  "condicao": [
+   "importante",
+   "jan",
+   "jun",
+   "seis",
+   "vinte"
+  ],
+  "atraso": [
+   "atrasou",
+   "cancelado",
+   "volta"
+  ],
+  "alarme": [
+   "debito",
+   "alarme",
+   "boletos",
+   "dia"
+  ],
+  "fechou": [
+   "fechou",
+   "meses",
+   "retroativa"
+  ],
+  "aposenta": [
+   "aposentadoria",
+   "garantiu",
+   "informar"
+  ],
+  "regra": [
+   "paga",
+   "contador"
+  ],
+  "conferir": [
+   "regularize",
+   "ecac"
+  ],
+  "espera": [
+   "dez",
+   "declaracao"
+  ],
+  "golpe": [
+   "golpe",
+   "pix",
+   "senha",
+   "oficial"
+  ],
+  "bonus": [
+   "oitenta",
+   "cento10",
+   "cento40",
+   "empregados"
+  ],
+  "fim": [
+   "resumo1",
+   "resumo2",
+   "resumo3",
+   "manda"
+  ],
+  "urgente": [
+   "prazo",
+   "pgmei",
+   "apurado",
+   "registrado",
+   "gerar",
+   "entrega",
+   "semela"
+  ]
+ },
+ "cenas": [
+  [
+   "c1a",
+   "gancho",
+   null
+  ],
+  [
+   "c2a",
+   "pegadinha",
+   -3
+  ],
+  [
+   "c3a",
+   "lei",
+   -3
+  ],
+  [
+   "c4a",
+   "das",
+   -3
+  ],
+  [
+   "c5a",
+   "quantos",
+   -3
+  ],
+  [
+   "c6a",
+   "data",
+   -3
+  ],
+  [
+   "c7a",
+   "setembro",
+   -3
+  ],
+  [
+   "c8a",
+   "onde",
+   -3
+  ],
+  [
+   "c9a",
+   "fica",
+   -3
+  ],
+  [
+   "c10a",
+   "depois",
+   -3
+  ],
+  [
+   "c11a",
+   "automatico",
+   -3
+  ],
+  [
+   "c24a",
+   "urgente",
+   -3
+  ],
+  [
+   "c12a",
+   "parcelamento",
+   -3
+  ],
+  [
+   "c13a",
+   "condicao",
+   -3
+  ],
+  [
+   "c14a",
+   "atraso",
+   -3
+  ],
+  [
+   "c15a",
+   "alarme",
+   -3
+  ],
+  [
+   "c16a",
+   "fechou",
+   -3
+  ],
+  [
+   "c17a",
+   "aposenta",
+   -3
+  ],
+  [
+   "c18a",
+   "regra",
+   -3
+  ],
+  [
+   "c19a",
+   "conferir",
+   -3
+  ],
+  [
+   "c20a",
+   "espera",
+   -3
+  ],
+  [
+   "c21a",
+   "golpe",
+   -3
+  ],
+  [
+   "c22a",
+   "bonus",
+   -3
+  ],
+  [
+   "c23a",
+   "fim",
+   -3
+  ]
+ ],
+ "carimbos": []
+}

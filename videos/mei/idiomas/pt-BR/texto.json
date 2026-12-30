@@ -1,0 +1,31 @@
+{
+ "idioma": "pt-BR",
+ "direcao": "Notícia útil para quem tem MEI: explica o perdão das dívidas com clareza, animado, direto, alertando sobre a condição e os golpes.",
+ "falas": {
+  "gancho": "Dívida de MEI / vai [sumir]sumir<destaque> sozinha / no dia 1º de / [janeiro]janeiro / de 2027. / Sem pedir, / sem pagar [taxa]taxa, / sem fazer nada.",
+  "pegadinha": "Só que / não é [toda]toda<perigo> / dívida. / E tem uma / [pegadinha]pegadinha<perigo> / que pode trazer / tudo de [devolta]volta. / Presta atenção, / porque é ela / que vai pegar / muita gente.",
+  "lei": "Isso tá na [lei]Lei / Complementar 238, / de outubro de / 2026. / Ela manda perdoar / a dívida de [inss]INSS<destaque> / do MEI.",
+  "das": "Sabe o [das]DAS, / aquele boleto / de todo mês? / Dentro dele / tem a parte / do [dentro]INSS. / É essa que [some]some.<destaque> / Com [juros]juros, / [multa]multa / e tudo.",
+  "quantos": "E quanta [gente]gente é? / Cerca de [milhoes]4 / milhões<destaque> de MEIs. / 4 milhões.",
+  "data": "Agora guarda / essa [data]data: / 13 de outubro<destaque> de / 2026. / Entra o que / [venceu]venceu / até esse dia. / Na prática, / os meses / até [agosto]agosto de / 2026.",
+  "setembro": "O DAS de [setembro]setembro / venceu em 20 de / outubro, / né? / Então já ficou de / [fora]fora.<perigo>",
+  "onde": "E tanto faz / se a dívida / tá na [receita]Receita, / em dívida [ativa]ativa, / [protestada]protestada / ou [parcelada]parcelada. / Entrou no prazo, / é [perdoada]perdoada.<destaque>",
+  "fica": "Só que o DAS / não é só INSS. / Tem também / o [icms]ICMS / e o [iss]ISS, / que são do estado / e da cidade. / Esses [continuam]continuam.<perigo> / Não foram / perdoados.",
+  "depois": "Dívida depois / de 13 de [outubro]outubro / também continua. / E o que você [pagou]já / pagou / não volta. / Nem um [centavo]centavo.<perigo>",
+  "automatico": "Precisa fazer / alguma coisa? / Pra maioria, / [nao]não. / É automático.<destaque> / A exceção / é quem entrou / na [justica]Justiça / pra discutir / essa dívida. / Aí tem que / [desistir]desistir da ação / e fazer o [pedido]pedido.",
+  "urgente": "Só que / atenção, / que tem / [prazo]prazo:<perigo> / 31 de / dezembro. / Abre o / [pgmei]PGMEI / e olha os / meses atrasados. / Tá escrito / [apurado]Apurado, / não? / Então essa / dívida nem foi / registrada, / e o que não foi / [registrado]registrado / não é perdoado.<perigo> / Clica em / Apurar / e [gerar]gerar DAS. / E se faltar / declaração anual, / [entrega]entrega antes, / porque / [semela]sem ela / o sistema não / gera o boleto.",
+  "parcelamento": "E quem tem / [parcelamento]parcelamento? / Se o acordo / só tem dívida / perdoada, / ele é [encerrado]encerrado. / Se tem imposto / [misturado]misturado, / a Receita / recalcula. / Mas até [dezembro]31 de / dezembro / tudo continua / valendo, / tá?",
+  "condicao": "Agora é a parte / mais [importante]importante. / Se você continua / MEI, / tem que pagar em / dia / o DAS / de [jan]janeiro / a [jun]junho<destaque> de 2027. / São [seis]seis meses. / Os boletos vencem / de fevereiro a / julho, / normalmente / no dia [vinte]20.",
+  "atraso": "[atrasou]Atrasou? / O perdão / é [cancelado]cancelado.<perigo> / A dívida [volta]volta. / E o parcelamento / antigo / não volta junto.",
+  "alarme": "Então bota / no débito / [debito]automático, / põe [alarme]alarme, / faz o que for. / 6 [boletos]boletos. / Em [dia]dia.<destaque>",
+  "fechou": "E quem [fechou]já fechou / o MEI? / Também é / perdoado,<destaque> / se a dívida é / da época / em que era MEI. / E não precisa / cumprir essa / condição / dos [meses]seis meses. / A exceção / é quem foi / desenquadrado / com data / [retroativa]retroativa,<perigo> / pegando o período / da dívida.",
+  "aposenta": "E olha um detalhe / que quase ninguém / tá falando. / Esse mês perdoado / conta pra / [aposentadoria]aposentadoria? / Ninguém [garantiu]garantiu / que conta.<perigo> / A Receita / vai informar o / [informar]INSS, / e o INSS / ainda vai dizer / o que faz.",
+  "regra": "Só que, / pela regra geral, / o que conta / é contribuição / [paga]paga.<destaque> / Então, / se você precisa / desses meses, / fala com um / [contador]contador / ou com o INSS / antes de contar / com eles.",
+  "conferir": "A partir de / janeiro, / olha no portal / [regularize]Regularize / o que tava / em dívida ativa. / O resto / você vê / nos serviços da / Receita, / pelo [ecac]e-CAC.",
+  "espera": "Se não sumir / no dia 1º, / calma. / A recomendação / é esperar / até o dia [dez]10,<destaque> / porque o sistema / demora pra / atualizar. / E a [declaracao]declaração / anual do MEI / continua / obrigatória, / inclusive as / atrasadas.",
+  "golpe": "Vai chover [golpe]golpe.<perigo> / O perdão / é de graça / e automático. / Chegou mensagem / pedindo [pix]Pix / pra liberar o / perdão? / É golpe. / Link pedindo / [senha]senha / ou dado do banco? / Golpe. / Digite você mesmo / o endereço / do site [oficial]oficial.",
+  "bonus": "E a mesma lei / trouxe mais / coisa. / O limite de / faturamento / do MEI, / que era de [oitenta]81 mil / por ano, / vai pra [cento10]110 mil / em 2027 / e [cento40]140 mil em / 2028.<destaque> / E agora / vai poder ter [empregados]dois / empregados, / em vez de 1.",
+  "fim": "Então resume / comigo: / dívida de INSS / vencida até 13 de / outubro / [resumo1]some. / ICMS e ISS / [resumo2]ficam. / E os 6 primeiros / boletos / de 2027 / têm que ser pagos / em [resumo3]dia. / [manda]Manda esse vídeo / pra aquele MEI / que tá devendo."
+ },
+ "textos": {}
+}
