@@ -23,7 +23,7 @@ const Thumb = () => <AbsoluteFill>
     <Faixa y={190} t="MINHA NAMORADA" s={88} cor={CR} c={L} r={-3} />
     <Faixa y={385} t="FOI INTERNADA" s={94} cor={VERM} c={CR} r={2} />
     <Balao x={540} y={640} t="depois da festa…" cor={AM} lado={1} />
-    <Faixa y={1790} t="O QUE VOCÊ FARIA?" s={70} cor={VERDE} c={L} r={-2} />
+    <Faixa y={1790} t="TERMINA OU FICA?" s={80} cor={VERDE} c={L} r={-2} />
   </svg>
 </AbsoluteFill>;
 
