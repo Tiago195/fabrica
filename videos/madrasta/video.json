@@ -1,0 +1,364 @@
+{
+ "titulo": "Tratamento VIP na madrasta",
+ "estilo": "papel",
+ "mestre": "pt-BR",
+ "fps": 30,
+ "folga_final": 45,
+ "falas": [
+  "g1",
+  "g2",
+  "g3",
+  "c1",
+  "c2",
+  "c3",
+  "u1",
+  "u2",
+  "u3",
+  "u4",
+  "u5",
+  "u6",
+  "u7",
+  "u8",
+  "u9",
+  "v1",
+  "v2",
+  "v3",
+  "v4",
+  "t1",
+  "t2",
+  "t3",
+  "t4",
+  "t5",
+  "t6",
+  "t7",
+  "t8",
+  "f1",
+  "f2",
+  "f3",
+  "f4",
+  "f5",
+  "f6"
+ ],
+ "marcos": {
+  "g1": [
+   "fiscal",
+   "fiz"
+  ],
+  "g2": [
+   "bateu",
+   "laudo",
+   "correr"
+  ],
+  "g3": [
+   "irmaos",
+   "paciencia"
+  ],
+  "c1": [
+   "voltar",
+   "juntou",
+   "quatro",
+   "filhos"
+  ],
+  "c2": [
+   "dez",
+   "traiu",
+   "novinha"
+  ],
+  "c3": [
+   "manicure",
+   "sozinha",
+   "morar",
+   "semana"
+  ],
+  "u1": [
+   "implicancia",
+   "cresceu",
+   "abracar",
+   "xodo",
+   "avo"
+  ],
+  "u2": [
+   "senta"
+  ],
+  "u3": [
+   "olha",
+   "gracinha"
+  ],
+  "u4": [
+   "ciume",
+   "satisfacao"
+  ],
+  "u5": [
+   "louca"
+  ],
+  "u6": [
+   "exemplar"
+  ],
+  "u7": [
+   "rebelde",
+   "culpa",
+   "tia"
+  ],
+  "u8": [
+   "irmao",
+   "pandemia",
+   "devolveu",
+   "bomba"
+  ],
+  "u9": [
+   "bipolar",
+   "longe",
+   "dinheiro",
+   "medo"
+  ],
+  "v1": [
+   "ano",
+   "liga"
+  ],
+  "v2": [
+   "tranquilo",
+   "filhinho",
+   "deus"
+  ],
+  "v3": [
+   "conviver",
+   "meses",
+   "bateu3",
+   "palido",
+   "marcada"
+  ],
+  "v4": [
+   "surtou",
+   "tirar",
+   "obrigar",
+   "nao",
+   "corretivo"
+  ],
+  "t1": [
+   "rumo",
+   "direto",
+   "namorado"
+  ],
+  "t2": [
+   "calma",
+   "crise",
+   "resolvendo"
+  ],
+  "t3": [
+   "cara"
+  ],
+  "t4": [
+   "escureceu"
+  ],
+  "t5": [
+   "dobro",
+   "foi"
+  ],
+  "t6": [
+   "tratamento",
+   "urubu"
+  ],
+  "t7": [
+   "defender",
+   "meio",
+   "caos"
+  ],
+  "t8": [
+   "lavei",
+   "combinando"
+  ],
+  "f1": [
+   "fugiram",
+   "estado",
+   "parentes"
+  ],
+  "f2": [
+   "achar",
+   "perdida"
+  ],
+  "f3": [
+   "falando"
+  ],
+  "f4": [
+   "amo",
+   "escolhi"
+  ],
+  "f5": [
+   "passe",
+   "brasil",
+   "longe2"
+  ],
+  "f6": [
+   "voce",
+   "conta"
+  ]
+ },
+ "cenas": [
+  [
+   "c1a",
+   "g1",
+   null
+  ],
+  [
+   "c2a",
+   "g2",
+   -3
+  ],
+  [
+   "c3a",
+   "g3",
+   -3
+  ],
+  [
+   "c4a",
+   "c1",
+   -3
+  ],
+  [
+   "c5a",
+   "c2",
+   -3
+  ],
+  [
+   "c6a",
+   "c3",
+   -3
+  ],
+  [
+   "c7a",
+   "u1",
+   -3
+  ],
+  [
+   "c8a",
+   "u2",
+   -3
+  ],
+  [
+   "c9a",
+   "u3",
+   -3
+  ],
+  [
+   "c10a",
+   "u4",
+   -3
+  ],
+  [
+   "c11a",
+   "u5",
+   -3
+  ],
+  [
+   "c12a",
+   "u6",
+   -3
+  ],
+  [
+   "c13a",
+   "u7",
+   -3
+  ],
+  [
+   "c14a",
+   "u8",
+   -3
+  ],
+  [
+   "c15a",
+   "u9",
+   -3
+  ],
+  [
+   "c16a",
+   "v1",
+   -3
+  ],
+  [
+   "c17a",
+   "v2",
+   -3
+  ],
+  [
+   "c18a",
+   "v3",
+   -3
+  ],
+  [
+   "c19a",
+   "v4",
+   -3
+  ],
+  [
+   "c20a",
+   "t1",
+   -3
+  ],
+  [
+   "c21a",
+   "t2",
+   -3
+  ],
+  [
+   "c22a",
+   "t3",
+   -3
+  ],
+  [
+   "c23a",
+   "t4",
+   -3
+  ],
+  [
+   "c24a",
+   "t5",
+   -3
+  ],
+  [
+   "c25a",
+   "t6",
+   -3
+  ],
+  [
+   "c26a",
+   "t7",
+   -3
+  ],
+  [
+   "c27a",
+   "t8",
+   -3
+  ],
+  [
+   "c28a",
+   "f1",
+   -3
+  ],
+  [
+   "c29a",
+   "f2",
+   -3
+  ],
+  [
+   "c30a",
+   "f3",
+   -3
+  ],
+  [
+   "c31a",
+   "f4",
+   -3
+  ],
+  [
+   "c32a",
+   "f5",
+   -3
+  ],
+  [
+   "c33a",
+   "f6",
+   -3
+  ]
+ ],
+ "carimbos": []
+}
